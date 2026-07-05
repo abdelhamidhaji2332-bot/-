@@ -1,0 +1,2580 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ملخص اللغة العربية | باكالوريا 2025 | شعبة الآداب</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  /* ╔══════════════════════════════════════════╗
+     ║  PALETTE: Deep Sapphire + Warm Coral     ║
+     ║  + Soft Mint + Warm Ivory                ║
+     ╚══════════════════════════════════════════╝ */
+  :root {
+    /* Primary — Deep Sapphire Navy */
+    --navy:       #1e2d4a;
+    --navy-deep:  #111c30;
+    --navy-mid:   #2a3f62;
+    --navy-light: #3d5a8a;
+
+    /* Accent 1 — Warm Coral */
+    --coral:      #e05c4b;
+    --coral-light:#f0876f;
+    --coral-dark: #b03830;
+    --coral-pale: #fdf0ee;
+
+    /* Accent 2 — Soft Mint / Teal */
+    --teal:       #2a9d8f;
+    --teal-light: #52c4b4;
+    --teal-dark:  #1a6b60;
+    --teal-pale:  #edfaf8;
+
+    /* Accent 3 — Golden Amber */
+    --amber:      #e8a020;
+    --amber-light:#f0c050;
+    --amber-dark: #b07010;
+    --amber-pale: #fffbf0;
+
+    /* Accent 4 — Lavender Violet */
+    --violet:     #6c5ce7;
+    --violet-light:#a29bfe;
+    --violet-pale: #f3f0ff;
+
+    /* Neutrals */
+    --paper:      #f8f9fc;
+    --surface:    #ffffff;
+    --surface-2:  #f0f4f9;
+    --border:     #d0dae8;
+    --border-light: #e4ecf4;
+    --text-main:  #1a2540;
+    --text-muted: #5a6a85;
+    --text-light: #8a9ab8;
+
+    /* Shadows */
+    --shadow-sm:  0 1px 6px rgba(30,45,74,0.08);
+    --shadow-md:  0 4px 20px rgba(30,45,74,0.12);
+    --shadow-lg:  0 8px 32px rgba(30,45,74,0.16);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--paper);
+    color: var(--text-main);
+    line-height: 1.8;
+    display: flex;
+    min-height: 100vh;
+  }
+
+  /* ===== SIDEBAR ===== */
+  #sidebar {
+    width: 280px;
+    min-width: 280px;
+    background: linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 100%);
+    position: fixed;
+    top: 0; right: 0;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 100;
+    border-left: 3px solid var(--teal);
+    scrollbar-width: thin;
+    scrollbar-color: var(--teal) var(--navy-deep);
+    box-shadow: -4px 0 20px rgba(17,28,48,0.4);
+  }
+
+  #sidebar::-webkit-scrollbar { width: 4px; }
+  #sidebar::-webkit-scrollbar-track { background: var(--navy-deep); }
+  #sidebar::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 2px; }
+
+  .sidebar-header {
+    padding: 28px 20px 18px;
+    border-bottom: 1px solid rgba(42,157,143,0.25);
+    text-align: center;
+    background: linear-gradient(135deg, rgba(42,157,143,0.15), transparent);
+  }
+
+  .sidebar-header h1 {
+    font-family: 'Amiri', serif;
+    color: #e8f4f2;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+  }
+
+  .sidebar-header .badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    color: white;
+    font-size: 0.6rem;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 20px;
+    margin-top: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-section {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(42,157,143,0.1);
+  }
+
+  .nav-section-title {
+    color: var(--teal-light);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 12px 20px 4px;
+    opacity: 0.9;
+  }
+
+  .nav-link {
+    display: block;
+    color: rgba(200,220,240,0.75);
+    text-decoration: none;
+    padding: 7px 20px 7px 28px;
+    font-size: 0.81rem;
+    transition: all 0.2s ease;
+    border-right: 3px solid transparent;
+    position: relative;
+  }
+
+  .nav-link:hover {
+    color: #e8f4f2;
+    background: rgba(42,157,143,0.12);
+    border-right-color: var(--teal);
+  }
+
+  .nav-link::before {
+    content: '▸';
+    position: absolute;
+    right: 12px;
+    color: var(--teal-dark);
+    font-size: 0.55rem;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  /* ===== MAIN CONTENT ===== */
+  #main {
+    margin-right: 280px;
+    flex: 1;
+    min-height: 100vh;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 55%, var(--navy-mid) 100%);
+    padding: 60px 60px 50px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 4px solid var(--teal);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    left: -10%;
+    width: 50%;
+    height: 180%;
+    background: radial-gradient(ellipse, rgba(42,157,143,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -20%;
+    right: 5%;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(224,92,75,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+  }
+
+  .hero-badge {
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    color: white;
+    padding: 6px 20px;
+    border-radius: 6px;
+    font-size: 0.73rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    box-shadow: 0 2px 10px rgba(42,157,143,0.4);
+  }
+
+  .hero h1 {
+    font-family: 'Amiri', serif;
+    color: #e8f4f2;
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .hero p {
+    color: rgba(200,220,240,0.8);
+    font-size: 0.88rem;
+    max-width: 600px;
+    line-height: 1.9;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 16px;
+    margin-top: 32px;
+    flex-wrap: wrap;
+  }
+
+  .stat-box {
+    background: rgba(42,157,143,0.12);
+    border: 1px solid rgba(42,157,143,0.3);
+    border-radius: 10px;
+    padding: 14px 20px;
+    text-align: center;
+    min-width: 110px;
+    backdrop-filter: blur(4px);
+    transition: transform 0.2s;
+  }
+
+  .stat-box:hover { transform: translateY(-2px); }
+
+  .stat-box .num {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--teal-light);
+    display: block;
+  }
+
+  .stat-box .lbl {
+    font-size: 0.7rem;
+    color: rgba(200,220,240,0.7);
+    margin-top: 2px;
+  }
+
+  /* ===== CONTENT AREA ===== */
+  .content-area {
+    padding: 40px 50px;
+  }
+
+  /* ===== SECTION HEADERS ===== */
+  .section-block {
+    margin-bottom: 50px;
+  }
+
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--border-light);
+    position: relative;
+  }
+
+  .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    right: 0;
+    width: 60px;
+    height: 2px;
+    background: var(--teal);
+  }
+
+  .section-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .icon-gold   { background: linear-gradient(135deg, var(--amber), var(--amber-dark)); color: white; }
+  .icon-red    { background: linear-gradient(135deg, var(--coral), var(--coral-dark)); color: white; }
+  .icon-green  { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: white; }
+  .icon-blue   { background: linear-gradient(135deg, var(--navy-light), var(--navy)); color: white; }
+  .icon-purple { background: linear-gradient(135deg, var(--violet), #4a3ab0); color: white; }
+
+  .section-title h2 {
+    font-family: 'Amiri', serif;
+    font-size: 1.6rem;
+    color: var(--navy);
+  }
+
+  .pts-badge {
+    margin-right: auto;
+    background: linear-gradient(135deg, var(--coral), var(--coral-dark));
+    color: white;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(224,92,75,0.3);
+  }
+
+  /* ===== CARDS ===== */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s;
+  }
+
+  .card:hover { box-shadow: var(--shadow-md); }
+
+  .card-header {
+    padding: 14px 20px;
+    font-weight: 700;
+    font-size: 0.93rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .card-header-gold   { background: linear-gradient(135deg, #fef8e7, #fdefc4); color: var(--amber-dark); border-bottom: 2px solid var(--amber); }
+  .card-header-red    { background: linear-gradient(135deg, #fef2f0, #fde0db); color: var(--coral-dark); border-bottom: 2px solid var(--coral); }
+  .card-header-green  { background: linear-gradient(135deg, #edfaf8, #d5f3ef); color: var(--teal-dark); border-bottom: 2px solid var(--teal); }
+  .card-header-blue   { background: linear-gradient(135deg, #eef3fb, #d8e5f5); color: var(--navy-mid); border-bottom: 2px solid var(--navy-light); }
+  .card-header-purple { background: linear-gradient(135deg, #f3f0ff, #e4dfff); color: #4a3ab0; border-bottom: 2px solid var(--violet); }
+  .card-header-dark   { background: linear-gradient(135deg, var(--navy), var(--navy-deep)); color: var(--teal-light); border-bottom: 2px solid var(--teal); }
+
+  .card-body {
+    padding: 20px;
+    background: var(--surface);
+  }
+
+  /* ===== LISTS ===== */
+  ul.styled, ol.styled {
+    padding-right: 20px;
+    margin: 8px 0;
+  }
+
+  ul.styled li, ol.styled li {
+    margin-bottom: 7px;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    position: relative;
+  }
+
+  ul.styled li::marker { color: var(--teal); font-size: 1.1em; }
+  ol.styled li::marker { color: var(--coral); font-weight: 700; }
+
+  /* ===== TABLES ===== */
+  table.exam-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    margin: 12px 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+  }
+
+  table.exam-table th {
+    background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+    color: var(--teal-light);
+    padding: 11px 14px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.5px;
+  }
+
+  table.exam-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+    line-height: 1.65;
+  }
+
+  table.exam-table tr:nth-child(even) td { background: var(--surface-2); }
+  table.exam-table tr:hover td { background: var(--teal-pale); transition: background 0.15s; }
+
+  table.exam-table td:first-child { font-weight: 600; color: var(--navy-mid); text-align: center; }
+  table.exam-table .pts-cell { text-align: center; font-weight: 900; color: var(--coral); font-size: 1rem; }
+
+  /* ===== HIGHLIGHT BOXES ===== */
+  .highlight-box {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 12px 0;
+    font-size: 0.87rem;
+    line-height: 1.75;
+    border-right: 4px solid;
+  }
+
+  .hb-gold  { background: var(--amber-pale);  border-color: var(--amber);  }
+  .hb-red   { background: var(--coral-pale);  border-color: var(--coral);  }
+  .hb-green { background: var(--teal-pale);   border-color: var(--teal);   }
+  .hb-blue  { background: #eef3fb;            border-color: var(--navy-light); }
+
+  .hb-title {
+    font-weight: 800;
+    margin-bottom: 7px;
+    font-size: 0.79rem;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--navy);
+  }
+
+  /* ===== GRID ===== */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+
+  /* ===== MINI CARDS ===== */
+  .mini-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 0.83rem;
+  }
+
+  .mini-card h4 {
+    color: var(--navy-mid);
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    font-weight: 700;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed var(--border);
+  }
+
+  /* ===== SCORE BARS ===== */
+  .score-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+  }
+
+  .score-label { min-width: 120px; font-weight: 600; color: var(--text-muted); }
+  .score-bar-wrap { flex: 1; height: 10px; background: var(--border-light); border-radius: 5px; overflow: hidden; }
+  .score-bar { height: 100%; border-radius: 5px; background: linear-gradient(90deg, var(--teal-dark), var(--teal)); }
+  .score-pts { min-width: 60px; text-align: left; font-weight: 700; color: var(--coral); }
+
+  /* ===== METHODOLOGY STEPS ===== */
+  .steps {
+    counter-reset: step-counter;
+    list-style: none;
+    padding: 0;
+  }
+
+  .steps li {
+    counter-increment: step-counter;
+    display: flex;
+    gap: 14px;
+    margin-bottom: 12px;
+    font-size: 0.87rem;
+    line-height: 1.7;
+  }
+
+  .steps li::before {
+    content: counter(step-counter);
+    min-width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+    box-shadow: 0 2px 6px rgba(42,157,143,0.35);
+  }
+
+  /* ===== ALERT BOXES ===== */
+  .warning-box {
+    background: #fffbf0;
+    border: 1px solid #f0d060;
+    border-right: 4px solid var(--amber);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    margin: 10px 0;
+    color: #5a4000;
+  }
+
+  .warning-box::before {
+    content: '⚠ ';
+    font-size: 0.9rem;
+    color: var(--amber);
+  }
+
+  .error-box {
+    background: var(--coral-pale);
+    border: 1px solid #f5c0b8;
+    border-right: 4px solid var(--coral);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    margin: 10px 0;
+    color: var(--coral-dark);
+  }
+
+  .error-box::before {
+    content: '✗ ';
+    color: var(--coral);
+    font-weight: 700;
+  }
+
+  .tip-box {
+    background: var(--teal-pale);
+    border: 1px solid rgba(42,157,143,0.3);
+    border-right: 4px solid var(--teal);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    margin: 10px 0;
+    color: var(--teal-dark);
+  }
+
+  .tip-box::before {
+    content: '✓ ';
+    color: var(--teal);
+    font-weight: 700;
+  }
+
+  /* ===== DIVIDER ===== */
+  .ornament-divider {
+    text-align: center;
+    color: var(--teal);
+    font-size: 1.2rem;
+    letter-spacing: 10px;
+    margin: 32px 0;
+    opacity: 0.45;
+  }
+
+  /* ===== QUICK REF TAGS ===== */
+  .quick-ref-tag {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    color: white;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 5px;
+    margin: 2px;
+    vertical-align: middle;
+    box-shadow: 0 1px 4px rgba(42,157,143,0.3);
+  }
+
+  .concept-tag {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+    color: var(--teal-light);
+    font-size: 0.72rem;
+    padding: 3px 10px;
+    border-radius: 5px;
+    margin: 2px;
+  }
+
+  /* ===== TOC BOX ===== */
+  .toc-box {
+    background: linear-gradient(135deg, var(--navy-deep), var(--navy));
+    border: 1px solid rgba(42,157,143,0.35);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin-bottom: 40px;
+    color: white;
+    box-shadow: var(--shadow-md);
+  }
+
+  .toc-box h3 {
+    color: var(--teal-light);
+    font-family: 'Amiri', serif;
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(42,157,143,0.25);
+  }
+
+  .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 20px; }
+  .toc-item { font-size: 0.81rem; color: rgba(200,220,240,0.75); padding: 3px 0; }
+  .toc-item a { color: rgba(200,220,240,0.75); text-decoration: none; transition: color 0.15s; }
+  .toc-item a:hover { color: var(--teal-light); }
+  .toc-num { color: var(--teal); font-weight: 700; margin-left: 6px; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    #sidebar { display: none; }
+    #main { margin-right: 0; }
+    .content-area { padding: 20px; }
+    .hero { padding: 30px 20px; }
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+    .toc-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== PRINT ===== */
+  @media print {
+    #sidebar { display: none; }
+    #main { margin-right: 0; }
+    .card { break-inside: avoid; }
+  }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideInRight {
+    from { opacity: 0; transform: translateX(-16px); }
+    to   { opacity: 1; transform: translateX(0); }
+  }
+
+  .section-block { animation: fadeInUp 0.45s ease both; }
+  .section-block:nth-child(1) { animation-delay: 0.05s; }
+  .section-block:nth-child(2) { animation-delay: 0.12s; }
+  .section-block:nth-child(3) { animation-delay: 0.2s; }
+
+  strong { color: var(--navy-mid); }
+  em { color: var(--coral); font-style: normal; font-weight: 700; }
+
+  p { margin-bottom: 8px; font-size: 0.88rem; line-height: 1.85; }
+
+  .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+  .sub-title {
+    font-family: 'Amiri', serif;
+    font-size: 1.1rem;
+    color: var(--navy-mid);
+    margin: 16px 0 10px;
+    padding-right: 12px;
+    border-right: 3px solid var(--teal);
+    font-weight: 700;
+  }
+
+  /* ===== SCORE SUMMARY BOX ===== */
+  .score-summary-box {
+    background: linear-gradient(135deg, var(--navy-deep), var(--navy));
+    color: white;
+    border-radius: 14px;
+    padding: 26px;
+    margin: 20px 0;
+    border: 1px solid rgba(42,157,143,0.35);
+    box-shadow: var(--shadow-md);
+  }
+
+  .score-summary-box h3 {
+    color: var(--teal-light);
+    font-family: 'Amiri', serif;
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+  }
+
+  .big-score {
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+
+  .big-score-item {
+    text-align: center;
+    background: rgba(42,157,143,0.12);
+    border: 1px solid rgba(42,157,143,0.28);
+    border-radius: 10px;
+    padding: 14px 20px;
+    flex: 1;
+    min-width: 120px;
+    transition: background 0.2s;
+  }
+
+  .big-score-item:hover { background: rgba(42,157,143,0.2); }
+  .big-score-item .n { font-size: 1.8rem; font-weight: 900; color: var(--teal-light); display: block; }
+  .big-score-item .l { font-size: 0.72rem; color: rgba(200,220,240,0.75); }
+</style>
+</head>
+<body>
+
+<!-- ===== SIDEBAR ===== -->
+<nav id="sidebar">
+  <div class="sidebar-header">
+    <h1>اللغة العربية<br>باكالوريا 2025</h1>
+    <div class="badge">شعبة الآداب والعلوم الإنسانية</div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-section-title">عام</div>
+    <a class="nav-link" href="#toc">فهرس المحتوى</a>
+    <a class="nav-link" href="#framework">الإطار المرجعي</a>
+    <a class="nav-link" href="#scoring">سلم التنقيط</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-section-title">درس النصوص — 14 ن</div>
+    <a class="nav-link" href="#ihya">إحياء النموذج</a>
+    <a class="nav-link" href="#soual">سؤال الذات</a>
+    <a class="nav-link" href="#takser">تكسير البنية</a>
+    <a class="nav-link" href="#tajdid">تجديد الرؤيا</a>
+    <a class="nav-link" href="#qissa">القصة القصيرة</a>
+    <a class="nav-link" href="#masrahiya">المسرحية</a>
+    <a class="nav-link" href="#ijtimae">المنهج الاجتماعي</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-section-title">الدرس اللغوي</div>
+    <a class="nav-link" href="#lugha-sh">الظواهر الشعرية</a>
+    <a class="nav-link" href="#lugha-sr">الظواهر السردية</a>
+    <a class="nav-link" href="#hijaj">الحجاج والاتساق</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-section-title">درس المؤلفات — 6 ن</div>
+    <a class="nav-link" href="#majati">ظاهرة الشعر الحديث</a>
+    <a class="nav-link" href="#mahfuz">اللص والكلاب</a>
+    <a class="nav-link" href="#ibn-roumi">ابن الرومي في مدن الصفيح</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-section-title">الدرس اللغوي — الدورة الثانية</div>
+    <a class="nav-link" href="#af3al-kalamiya">الأفعال الكلامية</a>
+    <a class="nav-link" href="#ittisaq-detail">الاتساق (التفصيل)</a>
+    <a class="nav-link" href="#insijam-detail">الانسجام (التفصيل)</a>
+    <a class="nav-link" href="#khutata-sardiya">الخطاطة السردية</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-section-title">منهجيات وأدوات</div>
+    <a class="nav-link" href="#manhajiya-nossos">منهجية درس النصوص</a>
+    <a class="nav-link" href="#manhajiya-moalafat">منهجية درس المؤلفات</a>
+    <a class="nav-link" href="#tabir">التعبير والإنشاء</a>
+    <a class="nav-link" href="#akhta">الأخطاء الشائعة</a>
+    <a class="nav-link" href="#tips">نصائح الامتحان</a>
+  </div>
+</nav>
+
+<!-- ===== MAIN ===== -->
+<main id="main">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-top">
+      <div class="hero-badge">باكالوريا 2025 — الدورة الرئيسية</div>
+    </div>
+    <h1>ملخص اللغة العربية وآدابها</h1>
+    <p>شعبة الآداب والعلوم الإنسانية — مسلكا الآداب والعلوم الإنسانية<br>
+    دليل شامل ومكثف للمراجعة النهائية قبل الامتحان الوطني الموحد</p>
+    <div class="hero-stats">
+      <div class="stat-box"><span class="num">20</span><span class="lbl">مجموع النقط</span></div>
+      <div class="stat-box"><span class="num">14</span><span class="lbl">درس النصوص</span></div>
+      <div class="stat-box"><span class="num">6</span><span class="lbl">درس المؤلفات</span></div>
+      <div class="stat-box"><span class="num">4</span><span class="lbl">مكونات المادة</span></div>
+      <div class="stat-box"><span class="num">2</span><span class="lbl">مجالا الاختبار</span></div>
+    </div>
+  </header>
+
+  <div class="content-area">
+
+    <!-- TOC -->
+    <div class="toc-box" id="toc">
+      <h3>📋 فهرس المحتوى</h3>
+      <div class="toc-grid">
+        <div class="toc-item"><span class="toc-num">1.</span><a href="#framework">الإطار المرجعي والكفايات</a></div>
+        <div class="toc-item"><span class="toc-num">2.</span><a href="#scoring">جداول التخصيص والتنقيط</a></div>
+        <div class="toc-item"><span class="toc-num">3.</span><a href="#ihya">إحياء النموذج</a></div>
+        <div class="toc-item"><span class="toc-num">4.</span><a href="#soual">سؤال الذات</a></div>
+        <div class="toc-item"><span class="toc-num">5.</span><a href="#takser">تكسير البنية</a></div>
+        <div class="toc-item"><span class="toc-num">6.</span><a href="#tajdid">تجديد الرؤيا</a></div>
+        <div class="toc-item"><span class="toc-num">7.</span><a href="#qissa">القصة القصيرة</a></div>
+        <div class="toc-item"><span class="toc-num">8.</span><a href="#masrahiya">المسرحية</a></div>
+        <div class="toc-item"><span class="toc-num">9.</span><a href="#ijtimae">المنهج الاجتماعي</a></div>
+        <div class="toc-item"><span class="toc-num">10.</span><a href="#lugha-sh">الدرس اللغوي: الشعري</a></div>
+        <div class="toc-item"><span class="toc-num">11.</span><a href="#lugha-sr">الدرس اللغوي: السردي</a></div>
+        <div class="toc-item"><span class="toc-num">12.</span><a href="#hijaj">الحجاج والاتساق</a></div>
+        <div class="toc-item"><span class="toc-num">13.</span><a href="#majati">ظاهرة الشعر الحديث / المجاطي</a></div>
+        <div class="toc-item"><span class="toc-num">14.</span><a href="#mahfuz">اللص والكلاب / نجيب محفوظ</a></div>
+        <div class="toc-item"><span class="toc-num">14b.</span><a href="#ibn-roumi">ابن الرومي في مدن الصفيح</a></div>
+        <div class="toc-item"><span class="toc-num">14c.</span><a href="#af3al-kalamiya">الأفعال الكلامية</a></div>
+        <div class="toc-item"><span class="toc-num">14d.</span><a href="#ittisaq-detail">الاتساق المعجمي (التكرار والتضام)</a></div>
+        <div class="toc-item"><span class="toc-num">14e.</span><a href="#insijam-detail">الانسجام ومبادئه</a></div>
+        <div class="toc-item"><span class="toc-num">14f.</span><a href="#khutata-sardiya">الخطاطة السردية (تفصيل)</a></div>
+        <div class="toc-item"><span class="toc-num">15.</span><a href="#manhajiya-nossos">منهجية النصوص</a></div>
+        <div class="toc-item"><span class="toc-num">16.</span><a href="#manhajiya-moalafat">منهجية المؤلفات</a></div>
+        <div class="toc-item"><span class="toc-num">17.</span><a href="#tabir">التعبير والإنشاء</a></div>
+        <div class="toc-item"><span class="toc-num">18.</span><a href="#tips">نصائح ومفاتيح النجاح</a></div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 1. FRAMEWORK -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="framework">
+      <div class="section-title">
+        <div class="section-icon icon-gold">📐</div>
+        <h2>الإطار المرجعي والكفايات المستهدفة</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-gold">🎯 مكونات مادة اللغة العربية</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>درس النصوص:</strong> نصوص شعرية ونثرية أدبية ونقدية</li>
+              <li><strong>الدرس اللغوي:</strong> ظواهر لغوية من الظواهر المقررة</li>
+              <li><strong>درس التعبير والإنشاء:</strong> إنتاج نص كتابي</li>
+              <li><strong>درس المؤلفات:</strong> قراءة كتابين مقررين كاملين</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header card-header-blue">🏆 الكفايات الأربع المستهدفة</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>الكفاية الثقافية:</strong> معرفة التيارات والنظريات الأدبية</li>
+              <li><strong>الكفاية التواصلية:</strong> توظيف اللغة في مختلف السياقات</li>
+              <li><strong>الكفاية المنهجية:</strong> القراءة المنهجية وتحليل الخطاب</li>
+              <li><strong>الكفاية الاستراتيجية:</strong> تطوير الشخصية الناقدة المتوازنة</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-dark">⚖️ مجالا الاختبار الوطني</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead>
+              <tr><th>المجال</th><th>المحتوى</th><th>النقطة</th><th>النسبة</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>المجال الأول: درس النصوص</td>
+                <td>نص شعري أو نثري (إبداعي، نظري، تطبيقي) — موضوع إنشائي متكامل يدمج درس النصوص واللغوي والإنشائي</td>
+                <td class="pts-cell">14 ن</td>
+                <td class="pts-cell">70%</td>
+              </tr>
+              <tr>
+                <td>المجال الثاني: درس المؤلفات</td>
+                <td>قولة أو مقطع من أحد المؤلفين المقررين — كتابة موضوع متكامل</td>
+                <td class="pts-cell">6 ن</td>
+                <td class="pts-cell">30%</td>
+              </tr>
+              <tr>
+                <td><strong>المجموع</strong></td>
+                <td></td>
+                <td class="pts-cell">20 ن</td>
+                <td class="pts-cell">100%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 2. SCORING -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="scoring">
+      <div class="section-title">
+        <div class="section-icon icon-red">📊</div>
+        <h2>جداول التخصيص والتنقيط التفصيلية</h2>
+      </div>
+
+      <div class="score-summary-box">
+        <h3>📌 جدول التخصيص الإجمالي (مجالا الاختبار مجتمعَين)</h3>
+        <div class="big-score">
+          <div class="big-score-item"><span class="n">15%</span><span class="l">التأطير والملاحظة</span></div>
+          <div class="big-score-item"><span class="n">20%</span><span class="l">الفهم</span></div>
+          <div class="big-score-item"><span class="n">40%</span><span class="l">التحليل</span></div>
+          <div class="big-score-item"><span class="n">25%</span><span class="l">التركيب والتقويم</span></div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-gold">📝 سلم تنقيط درس النصوص (14 نقطة)</div>
+          <div class="card-body">
+            <table class="exam-table">
+              <thead><tr><th>المستوى المهاري</th><th>النقط</th><th>النسبة</th></tr></thead>
+              <tbody>
+                <tr><td>التأطير والملاحظة</td><td class="pts-cell">2 ن</td><td>14%</td></tr>
+                <tr><td>الفهم</td><td class="pts-cell">2 ن</td><td>14%</td></tr>
+                <tr><td>التحليل</td><td class="pts-cell">6 ن</td><td>43%</td></tr>
+                <tr><td>التركيب والتقويم</td><td class="pts-cell">4 ن</td><td>29%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header card-header-gold">📚 سلم تنقيط درس المؤلفات (6 نقط)</div>
+          <div class="card-body">
+            <table class="exam-table">
+              <thead><tr><th>المستوى المهاري</th><th>النقط</th><th>النسبة</th></tr></thead>
+              <tbody>
+                <tr><td>التأطير</td><td class="pts-cell">1 ن</td><td>16,66%</td></tr>
+                <tr><td>الفهم والتحليل</td><td class="pts-cell">4 ن</td><td>66,66%</td></tr>
+                <tr><td>التركيب والتقويم</td><td class="pts-cell">1 ن</td><td>16,66%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-red">🎯 القدرات المستهدفة في درس النصوص (14 ن) — تفصيل دقيق</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>النقط</th><th>القدرات المستهدفة</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="pts-cell">2 ن</td>
+                <td>ملاحظة النص وتأطيره داخل سياقه الأدبي والاجتماعي (الجنس، الحركة، الزمن، السياق)</td>
+              </tr>
+              <tr>
+                <td class="pts-cell">2 ن</td>
+                <td>تحديد المضامين الواردة في النص وتلخيصها — أو جرد قضايا النص وتصنيفها</td>
+              </tr>
+              <tr>
+                <td class="pts-cell">6 ن</td>
+                <td>تحديد الحقول المعجمية والدلالية + تفكيك النص إلى عناصره الأساسية + حصر الإشكاليات + رصد خصائص النص + بيان الطريقة المعتمدة في عرض القضايا</td>
+              </tr>
+              <tr>
+                <td class="pts-cell">4 ن</td>
+                <td>تركيب نتائج التحليل + الكشف عن مواقف صاحب النص ومقصديته + مناقشة المواقف وإبداء الرأي الشخصي + إبراز مدى تمثيلية النص للاتجاه أو التيار</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament-divider">❧ ✦ ❧</div>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- NOSOS SECTION HEADER -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block">
+      <div class="section-title">
+        <div class="section-icon icon-gold">📜</div>
+        <h2>المجال الأول: درس النصوص — التيارات والاتجاهات الأدبية</h2>
+        <span class="pts-badge">14 نقطة / 70%</span>
+      </div>
+      <div class="highlight-box hb-gold">
+        <div class="hb-title">🔑 ما يُختبر في درس النصوص</div>
+        يعتمد في التقويم على نص شعري أو نثري (إبداعي أو نظري أو تطبيقي) لكتابة موضوع إنشائي منهجي متكامل، يدمج فيه المترشح مكتسباته المعرفية والمنهجية واللغوية. المكونات الثلاثة (النصوص + اللغوي + التعبير) تظهر في سؤال واحد متكامل.
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 3. IHYA AL-NAMOUJ -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="ihya">
+      <div class="section-title">
+        <div class="section-icon icon-gold">🌙</div>
+        <h2>إحياء النموذج</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-gold">📖 التعريف والسياق التاريخي</div>
+          <div class="card-body">
+            <p><strong>تعريفه:</strong> تيار شعري نشأ في النصف الثاني من القرن التاسع عشر، دعا إلى العودة إلى نماذج الشعر العربي القديم (الجاهلي والعباسي) والاحتذاء بها أسلوبًا وموضوعًا وبناءً.</p>
+            <p><strong>السياق:</strong> ظهر في سياق النهضة العربية التي رافقت الاحتكاك بالحضارة الغربية والوعي القومي والديني.</p>
+            <p><strong>المرجعيات:</strong> يستلهم من المتنبي وأبي تمام والبحتري وسائر عيون الشعر الكلاسيكي.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header card-header-blue">🌟 أبرز الأعلام</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>محمود سامي البارودي:</strong> رائد مدرسة الإحياء، "ديوان البارودي"</li>
+              <li><strong>أحمد شوقي:</strong> أمير الشعراء، الشعر الوطني والاجتماعي</li>
+              <li><strong>حافظ إبراهيم:</strong> شاعر النيل، النزعة الوطنية والاجتماعية</li>
+              <li><strong>معروف الرصافي وجميل صدقي الزهاوي</strong> (العراق)</li>
+              <li><strong>شعراء المهجر الأوائل</strong> في مرحلة تحولهم</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">✨ الخصائص الفنية والجمالية</div>
+        <div class="card-body">
+          <div class="grid-3">
+            <div class="mini-card">
+              <h4>🔤 على صعيد اللغة</h4>
+              <ul class="styled">
+                <li>اللغة الفصيحة الرفيعة المعربة</li>
+                <li>اعتماد المعجم الكلاسيكي</li>
+                <li>الاستعانة بالقاموس والمفردات النادرة</li>
+                <li>الإكثار من الصور البلاغية التقليدية (التشبيه، الاستعارة، الكناية)</li>
+              </ul>
+            </div>
+            <div class="mini-card">
+              <h4>📏 على صعيد الشكل</h4>
+              <ul class="styled">
+                <li>الالتزام بالوحدة العضوية للبيت (شطران)</li>
+                <li>التقيد بعمود الشعر الخليلي (البحور والأوزان)</li>
+                <li>الالتزام بوحدة الروي والقافية</li>
+                <li>القصيدة التقليدية الطويلة</li>
+              </ul>
+            </div>
+            <div class="mini-card">
+              <h4>💡 على صعيد المضمون</h4>
+              <ul class="styled">
+                <li>استلهام موضوعات الشعر القديم: الفخر، المدح، الرثاء، الوصف</li>
+                <li>الوطنية والقومية العربية والإسلامية</li>
+                <li>مناهضة الاستعمار</li>
+                <li>إحياء المجد التاريخي الإسلامي</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="highlight-box hb-red">
+          <div class="hb-title">📌 نقاط متكررة في الامتحان</div>
+          <ul class="styled">
+            <li>التمييز بين الإحياء والرومانسية شكلًا ومضمونًا</li>
+            <li>دور البارودي في التأسيس للتيار</li>
+            <li>العلاقة بين الإحياء والنهضة</li>
+            <li>موقف الإحيائيين من الشعر القديم</li>
+            <li>نقد التيار (الجمود والتقليد)</li>
+          </ul>
+        </div>
+        <div class="highlight-box hb-green">
+          <div class="hb-title">✓ نقد التيار وتجاوزه</div>
+          <ul class="styled">
+            <li>اتُّهم بالجمود والتقليد الأعمى</li>
+            <li>انفصاله عن الواقع المعاش</li>
+            <li>إغفال الذاتية والتجربة الشخصية</li>
+            <li>شكّل مرحلة انتقالية نحو الرومانسية</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 4. SOUAL AL-DHAT -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="soual">
+      <div class="section-title">
+        <div class="section-icon icon-purple">🌹</div>
+        <h2>سؤال الذات — الاتجاه الرومانسي</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-purple">📖 التعريف والنشأة</div>
+          <div class="card-body">
+            <p><strong>تعريفه:</strong> تيار شعري عربي نشأ في العقود الأولى من القرن العشرين، تأثر بالرومانسية الأوروبية، وتمحور حول الذات والعاطفة والوجدان والطبيعة والتأمل في الوجود والموت والحب.</p>
+            <p><strong>مرجعياته:</strong> لامارتين، فيكتور هيغو، ميوسيه (فرنسا) — شيلي، كيتس (إنجلترا). ومن العرب: جبران خليل جبران، إيليا أبو ماضي (أدباء المهجر).</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-purple">🌟 الأعلام والمدارس</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>جماعة الديوان (مصر):</strong> عباس محمود العقاد، إبراهيم المازني، عبد الرحمن شكري</li>
+              <li><strong>جماعة أبولو (مصر):</strong> أحمد زكي أبو شادي، علي محمود طه</li>
+              <li><strong>أدباء المهجر:</strong> جبران خليل جبران، إيليا أبو ماضي، ميخائيل نعيمة</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-purple">✨ الخصائص الفنية</div>
+        <div class="card-body">
+          <div class="grid-3">
+            <div class="mini-card">
+              <h4>🎭 الموضوعات</h4>
+              <ul class="styled">
+                <li>الذات والعاطفة والوجدان</li>
+                <li>الحب والألم والغربة</li>
+                <li>الطبيعة والوحدة والحنين</li>
+                <li>التأمل في الوجود والموت</li>
+                <li>التمرد على الواقع والمجتمع</li>
+                <li>الحرية والانعتاق</li>
+              </ul>
+            </div>
+            <div class="mini-card">
+              <h4>🎨 الأسلوب</h4>
+              <ul class="styled">
+                <li>الصورة الشعرية الموحية والرمزية</li>
+                <li>لغة وجدانية شفافة عذبة</li>
+                <li>الرمز والأسطورة توظيفًا دلاليًا</li>
+                <li>بعض التجديد في الشكل (ستروف)</li>
+                <li>التضمين والحجب</li>
+              </ul>
+            </div>
+            <div class="mini-card">
+              <h4>📏 الشكل</h4>
+              <ul class="styled">
+                <li>ما زال يلتزم بالوزن والقافية</li>
+                <li>ظهور الستروف (المقطعية)</li>
+                <li>بعضهم أخذ بالشعر المرسل</li>
+                <li>تجديد نسبي دون القطيعة التامة</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box hb-red">
+        <div class="hb-title">📌 نقاط دقيقة تتكرر في الامتحان</div>
+        التمييز بين الرومانسية والإحياء (الذاتية مقابل التقليد) — الفرق بين جماعة الديوان وأبولو — موقف العقاد من الوحدة العضوية — تأثير أدباء المهجر في تجديد الشعر — مفهوم الذاتية والتجربة الشعورية عند الرومانسيين.
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 5. TAKSER AL-BUNYA -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="takser">
+      <div class="section-title">
+        <div class="section-icon icon-red">⚡</div>
+        <h2>تكسير البنية — الشعر الحر</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-red">📖 التعريف والثورة الشعرية</div>
+          <div class="card-body">
+            <p><strong>تعريفه:</strong> حركة شعرية ظهرت في أواخر الأربعينيات، كسرت عمود الشعر التقليدي وتحررت من وحدة الوزن والقافية، معتمدةً على التفعيلة الواحدة المتكررة بشكل متفاوت في السطور.</p>
+            <p><strong>التأسيس:</strong> تُعدّ نازك الملائكة وبدر شاكر السياب رائديْ هذه الحركة، حيث نشرا أول قصائدهما الحرة عام 1947.</p>
+            <p><strong>التسمية:</strong> يُعرف أيضًا بـ"شعر التفعيلة" لكونه يعتمد التفعيلة وحدةً إيقاعية أساسية.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-red">🌟 الروّاد والأعلام</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>بدر شاكر السياب</strong> (العراق) — مؤسس الحداثة الشعرية العربية</li>
+              <li><strong>نازك الملائكة</strong> (العراق) — كتبت نظرية الشعر الحر</li>
+              <li><strong>صلاح عبد الصبور</strong> (مصر)</li>
+              <li><strong>أحمد عبد المعطي حجازي</strong> (مصر)</li>
+              <li><strong>خليل الحاوي</strong> (لبنان)</li>
+              <li><strong>أدونيس، محمود درويش</strong> (مراحل متأخرة)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-red">✨ الخصائص والتجديدات الجوهرية</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">على الصعيد الشكلي</div>
+              <ul class="styled">
+                <li>التحرر من وحدة الوزن والقافية الثابتة</li>
+                <li>اعتماد <strong>السطر الشعري</strong> بديلًا عن الشطرين</li>
+                <li>التفاوت في طول الأسطر حسب الشحنة الانفعالية</li>
+                <li>ظهور <strong>المقطع الشعري</strong> (Strophe) كوحدة بنائية</li>
+                <li>القافية الداخلية والموزّعة بدلًا من النهاية الثابتة</li>
+                <li><strong>الوقفة العروضية</strong> بديل موسيقى البيت التقليدي</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">على الصعيد الدلالي</div>
+              <ul class="styled">
+                <li>توظيف <strong>الرمز</strong> بوصفه بديلًا للتصريح</li>
+                <li>استلهام <strong>الأسطورة</strong> (اليونانية، الفينيقية، التراثية)</li>
+                <li>الانفتاح على الفلسفة الوجودية والفكر الحديث</li>
+                <li>ربط الذاتي بالجمعي والوطني والإنساني</li>
+                <li>البعد النقدي والتساؤلي للشاعر الحديث</li>
+                <li>كثافة الصورة الشعرية وتعدد مستوياتها</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box hb-red">
+        <div class="hb-title">📌 مفاهيم تتكرر في الامتحان بشكل مكثف</div>
+        <div class="tag-row">
+          <span class="quick-ref-tag">السطر الشعري</span>
+          <span class="quick-ref-tag">المقطع الشعري</span>
+          <span class="quick-ref-tag">الوقفة العروضية</span>
+          <span class="quick-ref-tag">التفعيلة</span>
+          <span class="quick-ref-tag">الرمز</span>
+          <span class="quick-ref-tag">الأسطورة</span>
+          <span class="quick-ref-tag">الصورة الشعرية</span>
+          <span class="quick-ref-tag">التوازي</span>
+          <span class="quick-ref-tag">التكرار</span>
+          <span class="quick-ref-tag">الانزياح</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 6. TAJDID AL-RU'YA -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="tajdid">
+      <div class="section-title">
+        <div class="section-icon icon-blue">🔮</div>
+        <h2>تجديد الرؤيا — قصيدة النثر والشعر المعاصر</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-blue">📖 التعريف</div>
+          <div class="card-body">
+            <p><strong>تعريفه:</strong> اتجاه شعري تجاوز حدود شعر التفعيلة بالتحرر الكلي من الوزن والقافية، مع الحفاظ على الكثافة الشعرية والإيقاع الداخلي والتركيز الدلالي.</p>
+            <p><strong>قصيدة النثر:</strong> نص شعري يفتقر إلى الوزن الخليلي، لكنه يتميز بالكثافة والإيحاء والشعرية العالية والوحدة العضوية.</p>
+            <p><strong>مجلة شعر اللبنانية</strong> (1957 — أدونيس، يوسف الخال...) كانت المنبر الأساسي لهذا الاتجاه.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-blue">🌟 الخصائص والأعلام</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>أدونيس (علي أحمد سعيد):</strong> منظّر ورائد قصيدة النثر</li>
+              <li><strong>محمود درويش:</strong> الجمع بين الهوية والتجريب الشعري</li>
+              <li><strong>أنسي الحاج:</strong> "لن" — أول ديوان في قصيدة النثر العربية (1960)</li>
+              <li>غياب الوزن والقافية الخارجيين</li>
+              <li>الإيقاع الداخلي والمد الصوتي</li>
+              <li>كثافة الدلالة وغموض القصد</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 7. QISSA -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="qissa">
+      <div class="section-title">
+        <div class="section-icon icon-green">📗</div>
+        <h2>النثر الحديث: القصة القصيرة</h2>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">📖 تعريف القصة القصيرة وخصائصها</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <p><strong>تعريفها:</strong> نوع أدبي نثري حديث يقدم حدثًا أو موقفًا أو لحظة درامية محورية عبر حبكة مركّزة وشخصيات محدودة وفضاء مكاني وزماني مضغوط، يُختتم بنهاية مفاجئة أو مفتوحة.</p>
+              <div class="sub-title">المكونات السردية الأساسية</div>
+              <ul class="styled">
+                <li><strong>الحدث:</strong> الواقعة المحورية التي يُبنى عليها السرد</li>
+                <li><strong>الشخصية:</strong> البطل والشخصيات الثانوية ووظائفها</li>
+                <li><strong>الفضاء:</strong> الحيز المكاني وعلاقته بالشخصيات</li>
+                <li><strong>الزمن:</strong> الزمن السردي والزمن الحكائي، الاسترجاع والاستباق</li>
+                <li><strong>الراوي والمنظور السردي:</strong> ضمير الغائب / المتكلم / المخاطب</li>
+                <li><strong>الحبكة:</strong> الخطاطة السردية وتطورها</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">الخطاطة السردية (النموذج الكلاسيكي)</div>
+              <ul class="steps">
+                <li>الوضع الأولي / الوضع الابتدائي</li>
+                <li>عنصر الاختلال (الحدث المحرك)</li>
+                <li>التحولات والعقدة</li>
+                <li>محاولة الحل</li>
+                <li>الوضع النهائي</li>
+              </ul>
+              <div class="sub-title" style="margin-top:12px">تقنيات السرد الحديثة</div>
+              <ul class="styled">
+                <li>تيار الوعي (المونولوج الداخلي)</li>
+                <li>تعدد الأصوات والرؤى</li>
+                <li>الاسترجاع الزمني (فلاش باك)</li>
+                <li>الحذف والخلاصة والتوقف</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 8. MASRAHIYA -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="masrahiya">
+      <div class="section-title">
+        <div class="section-icon icon-green">🎭</div>
+        <h2>النثر الحديث: المسرحية</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-green">📖 المسرحية وخصائصها</div>
+          <div class="card-body">
+            <p><strong>تعريفها:</strong> نوع أدبي دراماتيكي يُعرض على الخشبة، يقوم على الحوار والصراع بين الشخصيات المتناقضة نحو غاية درامية.</p>
+            <ul class="styled">
+              <li><strong>الفصل (الحدة):</strong> وحدة درامية كبرى</li>
+              <li><strong>المشهد:</strong> وحدة أصغر داخل الفصل</li>
+              <li><strong>الحوار:</strong> ركيزة البناء الدرامي (الديالوج)</li>
+              <li><strong>المونولوج:</strong> حديث الشخصية مع نفسها</li>
+              <li><strong>الإرشادات المسرحية:</strong> التوضيحات السياقية</li>
+              <li><strong>الصراع:</strong> المحرك الأساسي للحدث الدرامي</li>
+              <li><strong>الذروة والحل (الانفراج):</strong> بنية الحبكة</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-green">🏗️ البنية الدرامية للمسرحية</div>
+          <div class="card-body">
+            <ul class="steps">
+              <li><strong>التمهيد (Exposition):</strong> تقديم الشخصيات والفضاء والزمن</li>
+              <li><strong>تصاعد الحدث:</strong> تطور الصراع وتكثّفه</li>
+              <li><strong>الأزمة الكبرى / الذروة:</strong> أعلى نقطة توتر</li>
+              <li><strong>الانفراج:</strong> الحل والتهدئة</li>
+              <li><strong>النهاية:</strong> مآل الشخصيات وحسم الصراع</li>
+            </ul>
+            <div class="sub-title">أنواع المسرحية</div>
+            <ul class="styled">
+              <li>التراجيديا (المأساة): نهاية مأسوية</li>
+              <li>الكوميديا (الملهاة): نهاية سعيدة وهزلية</li>
+              <li>الدراما: الجمع بين الجانبين</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 9. AL-MANHAJ AL-IJTIMA'I -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="ijtimae">
+      <div class="section-title">
+        <div class="section-icon icon-blue">🏛️</div>
+        <h2>المنهج الاجتماعي في قراءة الأدب</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-blue">📖 تعريفه ومبادئه</div>
+          <div class="card-body">
+            <p><strong>تعريفه:</strong> منهج نقدي يعالج الأدب باعتباره وثيقةً اجتماعية تعكس البنية الاجتماعية والصراعات الطبقية والظروف التاريخية للمجتمع الذي أنتجه.</p>
+            <p><strong>مرجعياته:</strong> يستند إلى علم الاجتماع وإلى الفلسفة الماركسية (الاقتصاد، الطبقات) وإلى المادية التاريخية.</p>
+            <ul class="styled">
+              <li>الأدب انعكاس للواقع الاجتماعي</li>
+              <li>الأديب ابن بيئته وعصره</li>
+              <li>العمل الأدبي وثيقة اجتماعية وتاريخية</li>
+              <li>دراسة علاقة الكاتب بطبقته الاجتماعية</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-blue">🔧 آليات التطبيق</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li>ربط النص بسياقه التاريخي والاجتماعي</li>
+              <li>دراسة الشخصيات بوصفها نماذج اجتماعية</li>
+              <li>الكشف عن الصراعات الطبقية في النص</li>
+              <li>تحليل موقف الكاتب من قضايا عصره</li>
+              <li>ربط المضمون الأدبي بالواقع المادي</li>
+              <li>قراءة الأدب من منظور الالتزام والوظيفة الاجتماعية</li>
+            </ul>
+            <div class="warning-box">المنهج الاجتماعي قد يُهمل الخصوصية الجمالية للنص في مقابل تضخيم البعد الوثائقي</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament-divider">❧ ✦ ❧</div>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 10. LUGHA - SHI'RI -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="lugha-sh">
+      <div class="section-title">
+        <div class="section-icon icon-gold">🔬</div>
+        <h2>الدرس اللغوي: الظواهر الشعرية</h2>
+      </div>
+
+      <div class="highlight-box hb-gold">
+        <div class="hb-title">تذكير مهم</div>
+        الدرس اللغوي يُدمج في الموضوع الإنشائي لدرس النصوص — لا يُسأل عنه منفردًا في الامتحان الوطني، بل يوظّف المترشح معارفه اللغوية في تحليل النص.
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">🎵 الظواهر الإيقاعية والعروضية</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>المفهوم</th><th>التعريف والتوضيح</th></tr></thead>
+            <tbody>
+              <tr>
+                <td>التوازي</td>
+                <td>تكرار بنية نحوية أو إيقاعية متماثلة في سطرين أو أكثر، يُحدث تناسبًا موسيقيًا وتعزيزًا دلاليًا. أنواعه: توازٍ تركيبي، صوتي، دلالي.</td>
+              </tr>
+              <tr>
+                <td>التكرار</td>
+                <td>إعادة لفظة أو عبارة أو سطر شعري للتأكيد والتوكيد وشحن الدلالة وخلق الإيقاع. التكرار اللفظي والمعنوي والبنيوي.</td>
+              </tr>
+              <tr>
+                <td>السطر الشعري</td>
+                <td>الوحدة الإيقاعية الأساسية في شعر التفعيلة، بديلًا عن الشطرين في الشعر الكلاسيكي. يتفاوت في طوله حسب انفعال الشاعر.</td>
+              </tr>
+              <tr>
+                <td>المقطع الشعري</td>
+                <td>مجموعة من الأسطر الشعرية المتماسكة دلاليًا، تؤدي وظيفة متميزة داخل القصيدة. يعادل الكوبليه (Couplet/Strophe).</td>
+              </tr>
+              <tr>
+                <td>الوقفة العروضية</td>
+                <td>توقف صوتي لا يتزامن بالضرورة مع نهاية السطر الشعري، يخضع لضرورة النَّفَس والدلالة لا للوزن، ويُعطي القصيدة نبضًا حيًّا متدفقًا.</td>
+              </tr>
+              <tr>
+                <td>البحور الخليلية الشائعة</td>
+                <td>الطويل، البسيط، الكامل، الوافر، المتقارب، الرجز، الخفيف... كل بحر يُعطي نغمةً معينة تناسب الغرض الشعري.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">🖼️ الصورة الشعرية ومستوياتها</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">أنواع الصورة</div>
+              <ul class="styled">
+                <li><strong>التشبيه:</strong> وجه الشبه + الأداة + المُشبه به</li>
+                <li><strong>الاستعارة التصريحية:</strong> ذكر المشبه به وحذف المشبه</li>
+                <li><strong>الاستعارة المكنية:</strong> ذكر المشبه وإخفاء المشبه به</li>
+                <li><strong>الكناية:</strong> التعبير عن الفكرة بلازمها</li>
+                <li><strong>المجاز المرسل:</strong> علاقة غير المشابهة</li>
+                <li><strong>التجسيد:</strong> إعطاء المعنوي صورة حسية</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">وظائف الصورة</div>
+              <ul class="styled">
+                <li>التكثيف الدلالي في أقل الكلمات</li>
+                <li>الإيحاء وإثارة خيال القارئ</li>
+                <li>التعبير عن المشاعر المعقدة</li>
+                <li>الجمع بين الحسي والمعنوي</li>
+                <li>البعد الجمالي والفني للنص</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">🌙 الرمز والأسطورة في الشعر الحديث</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">الرمز</div>
+              <p>لفظ أو صورة أو شخصية تحيل إلى معنى يتجاوز دلالتها الحرفية. يُوظَّف في الشعر الحديث لاستحضار أبعاد وجدانية وحضارية وسياسية دون تصريح. أمثلة: البحر=الحرية/المجهول، الليل=القهر/الانتظار، الطائر=الحلم/الروح.</p>
+            </div>
+            <div>
+              <div class="sub-title">الأسطورة</div>
+              <p>توظيف نماذج من الميثولوجيا (اليونانية، الفينيقية، الرافدية، الإسلامية) لإضفاء عمق كوني على التجربة الشعرية الراهنة. أمثلة: تموز/عشتار (البعث والخصب) — سيزيف (العبثية) — أوديب (المصير).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 11. LUGHA - SARDI -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="lugha-sr">
+      <div class="section-title">
+        <div class="section-icon icon-green">📐</div>
+        <h2>الدرس اللغوي: الظواهر السردية</h2>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">🗺️ الخطاطة السردية والنموذج العاملي</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">الخطاطة السردية</div>
+              <p>نموذج بروب-لابوف لتحليل بنية الحكاية في خمس مراحل منطقية متتالية:</p>
+              <ul class="styled">
+                <li>الوضع الأولي (Situation initiale)</li>
+                <li>العامل المحرك / الاختلال</li>
+                <li>مرحلة التحولات والعقدة</li>
+                <li>محاولة الحل</li>
+                <li>الوضع النهائي / الخاتمة</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">النموذج العاملي (Greimas)</div>
+              <p>مخطط لتحليل الشخصيات ووظائفها في الحكاية ضمن ستة عوامل في ثلاثة محاور:</p>
+              <ul class="styled">
+                <li>محور الرغبة: الذات ↔ الموضوع</li>
+                <li>محور التواصل: المُرسِل ↔ المُرسَل إليه</li>
+                <li>محور الصراع: المساعد ↔ المعارض</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">⏱️ الزمن السردي وتقنياته</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>التقنية</th><th>التعريف</th><th>الوظيفة</th></tr></thead>
+            <tbody>
+              <tr><td>الاسترجاع (Analepse)</td><td>العودة إلى أحداث سابقة على لحظة السرد</td><td>الإخبار بالسوابق، التفسير، الكشف عن الشخصية</td></tr>
+              <tr><td>الاستباق (Prolepse)</td><td>الإشارة المسبقة إلى أحداث لاحقة</td><td>التشويق، خلق التوقع</td></tr>
+              <tr><td>التسريع / الخلاصة</td><td>تلخيص أحداث طويلة في صفحات قليلة</td><td>اختزال الزمن غير الدرامي</td></tr>
+              <tr><td>التوقف (Pause)</td><td>توقف السرد عند الوصف والتأمل</td><td>إبراز فضاء أو حالة شخصية</td></tr>
+              <tr><td>الحذف (Ellipse)</td><td>قفز عن مدة زمنية دون ذكرها</td><td>التركيز على المهم</td></tr>
+              <tr><td>المشهد (Scène)</td><td>تساوي الزمن السردي والزمن الحكائي</td><td>تكثيف الحدث الدرامي</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">👁️ الرؤية السردية والراوي</div>
+        <div class="card-body">
+          <div class="grid-3">
+            <div class="mini-card">
+              <h4>الرؤية من خلف (العليمة)</h4>
+              <p>الراوي يعرف أكثر من الشخصيات — ضمير الغائب عادةً — يطّلع على أفكار كل الشخصيات</p>
+            </div>
+            <div class="mini-card">
+              <h4>الرؤية من داخل (المحدودة)</h4>
+              <p>الراوي يعرف بقدر ما تعرفه شخصية واحدة فقط — مرتبط بوجهة نظر محددة</p>
+            </div>
+            <div class="mini-card">
+              <h4>الرؤية من خارج (الموضوعية)</h4>
+              <p>الراوي يسجل ما يُرى من خارج دون ولوج الأعماق — محايد موضوعي</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 12. HIJAJ -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="hijaj">
+      <div class="section-title">
+        <div class="section-icon icon-blue">⚖️</div>
+        <h2>الاتساق والانسجام وأساليب الحجاج</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-blue">🔗 الاتساق والانسجام في النص</div>
+          <div class="card-body">
+            <div class="sub-title">الاتساق (Cohésion)</div>
+            <p>ترابط الجمل شكليًا عبر أدوات لغوية ظاهرة تربط أجزاء النص ببعضها:</p>
+            <ul class="styled">
+              <li><strong>الإحالة:</strong> الضمائر وأسماء الإشارة والأسماء الموصولة</li>
+              <li><strong>الحذف والاستبدال</strong></li>
+              <li><strong>الوصل:</strong> أدوات الربط (الواو، الفاء، ثم، لكن، إذن...)</li>
+              <li><strong>الإطناب والتكرار</strong></li>
+            </ul>
+            <div class="sub-title" style="margin-top:12px">الانسجام (Cohérence)</div>
+            <p>الترابط الدلالي والمنطقي الخفي بين فقرات النص وأفكاره، حيث تتطور الأفكار بشكل منطقي متسق.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header card-header-blue">🗣️ أساليب الحجاج الرئيسية</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>الشاهد والمثال:</strong> تدعيم الفكرة بنماذج واقعية أو تاريخية أو أدبية</li>
+              <li><strong>التعريف:</strong> تحديد المفاهيم بدقة لبناء الحجة</li>
+              <li><strong>المقارنة:</strong> إبراز التشابه والاختلاف لصالح الموقف</li>
+              <li><strong>القياس (الاستنتاج):</strong> الانتقال من العام إلى الخاص أو العكس</li>
+              <li><strong>التفنيد:</strong> دحض موقف الخصم ونقضه</li>
+              <li><strong>الإيهام بالموضوعية:</strong> تقديم الرأي كحقيقة مسلّم بها</li>
+              <li><strong>الاستشهاد بالسلطة:</strong> الاستناد لأقوال علماء ومفكرين</li>
+              <li><strong>التضاد والمفارقة:</strong> إبراز التناقض لتعزيز الحجة</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament-divider">❧ ✦ ❧</div>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 13. MOALAFAT: MAJATI -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="majati">
+      <div class="section-title">
+        <div class="section-icon icon-red">📕</div>
+        <h2>المجال الثاني: درس المؤلفات — المؤلَّف النقدي</h2>
+        <span class="pts-badge">6 نقط / 30%</span>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-dark">📚 ظاهرة الشعر الحديث — أحمد المعداوي المجاطي</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">التعريف بالمؤلَّف</div>
+              <ul class="styled">
+                <li><strong>المؤلف:</strong> أحمد المعداوي المجاطي، شاعر ومفكر وناقد مغربي</li>
+                <li><strong>نوعه:</strong> دراسة نقدية — مؤلَّف نقدي</li>
+                <li><strong>موضوعه:</strong> تتبع ظاهرة الشعر الحديث في العالم العربي، دراسةً وتأصيلًا ونقدًا</li>
+                <li><strong>المنهج:</strong> يعتمد مناهج متعددة: التاريخي، والاجتماعي، والبنيوي</li>
+              </ul>
+
+              <div class="sub-title">المحاور الكبرى للكتاب</div>
+              <ul class="styled">
+                <li>نشأة الشعر الحديث وسياقاته التاريخية</li>
+                <li>العلاقة بين الشعر الحديث والقديم</li>
+                <li>تجارب الرواد في العالم العربي</li>
+                <li>خصائص الشعر الحديث فنيًّا وجماليًّا</li>
+                <li>الرمز والأسطورة في الشعر الحديث</li>
+                <li>إشكالية الشكل والمضمون</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">القضايا الأساسية التي يطرحها المجاطي</div>
+              <ul class="styled">
+                <li>أزمة الشعر الحديث وجذورها</li>
+                <li>علاقة الشاعر بالمتلقي في الشعر الحديث</li>
+                <li>الغموض والإبهام في الشعر الحديث</li>
+                <li>إشكالية التجديد بين الأصالة والمعاصرة</li>
+                <li>البعد الوطني والقومي في الشعر الحديث</li>
+                <li>دور الوعي النقدي عند الشاعر المعاصر</li>
+              </ul>
+
+              <div class="sub-title" style="margin-top:12px">المنهج المعتمد في تدريسه</div>
+              <ul class="styled">
+                <li><strong>التتبع الحدث:</strong> موقع المقطع ضمن مسار الكتاب</li>
+                <li><strong>القوى الفاعلة (العوامل):</strong> تحليل مواقف المجاطي وحججه</li>
+                <li><strong>البعد النفسي والاجتماعي</strong></li>
+                <li><strong>البنية الأسلوبية</strong></li>
+                <li><strong>تعرف الأسلوب</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-red">🎯 سلم التنقيط التفصيلي للمجاطي (6 نقط)</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>القدرة المستهدفة</th><th>النقطة</th></tr></thead>
+            <tbody>
+              <tr><td>وضع المؤلف في سياقه العام وتأطير المقطع / القولة في موضوع الامتحان</td><td class="pts-cell">1 ن</td></tr>
+              <tr><td>تحديد الإشكالية المطروحة في المقطع وتحليلها مع إبراز علاقتها بباقي قضايا المؤلف وبيان "المنهج" الذي اعتمده الكاتب</td><td class="pts-cell">4 ن</td></tr>
+              <tr><td>تركيب المعطيات المتوصل إليها لإبراز قيمة المؤلف وإبداء الرأي الشخصي وتعليله</td><td class="pts-cell">1 ن</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 14. MOALAFAT: MAHFUZ -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="mahfuz">
+      <div class="section-title">
+        <div class="section-icon icon-green">📗</div>
+        <h2>المؤلَّف السردي: اللص والكلاب — نجيب محفوظ</h2>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-dark">📚 اللص والكلاب — نجيب محفوظ</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">التعريف بالرواية والكاتب</div>
+              <ul class="styled">
+                <li><strong>الكاتب:</strong> نجيب محفوظ (1911-2006)، أديب مصري، حائز جائزة نوبل 1988</li>
+                <li><strong>الرواية:</strong> نُشرت عام 1961</li>
+                <li><strong>الموضوع:</strong> قصة سعيد مهران، اللص الذي خرج من السجن ليجد عالمه قد تغير وخانه أقرب الناس إليه</li>
+                <li><strong>الرمزية:</strong> تُعدّ رمزًا للإنسان المهمّش والمغدور في مجتمع يتسم بالظلم والخيانة</li>
+              </ul>
+
+              <div class="sub-title">الشخصيات الرئيسية</div>
+              <ul class="styled">
+                <li><strong>سعيد مهران:</strong> البطل — اللص الثائر الباحث عن العدالة</li>
+                <li><strong>نبوية:</strong> زوجته السابقة التي خانته مع رأفت</li>
+                <li><strong>رأفت عليش:</strong> تلميذه وصديقه الخائن</li>
+                <li><strong>الشيخ علي الجنيدي:</strong> رمز الروحانية والحكمة</li>
+                <li><strong>نور:</strong> المرأة التي أخلصت لسعيد</li>
+                <li><strong>سنا:</strong> ابنة سعيد التي يسعى لاسترجاعها</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">الأبعاد الفنية والدلالية</div>
+              <ul class="styled">
+                <li><strong>المونولوج الداخلي:</strong> التقنية الأساسية في الرواية (تيار الوعي)</li>
+                <li><strong>الزمن السردي:</strong> انكسار الزمن واضطرابه يعكس اضطراب سعيد النفسي</li>
+                <li><strong>الفضاء:</strong> القاهرة — الشوارع والحارات والمقابر</li>
+                <li><strong>الرمز:</strong> الكلاب (رمز الخيانة والانحطاط) — الليل (الضياع والموت)</li>
+                <li><strong>النهاية:</strong> مأساوية — سعيد محاصَر ومُصفَّى</li>
+              </ul>
+
+              <div class="sub-title">المنهج في تدريس اللص والكلاب</div>
+              <ul class="steps">
+                <li>تحديد موقع المقطع في المسار العام للأحداث</li>
+                <li>تحليل المقطع باعتماد منظور واحد أو أكثر</li>
+                <li>تتبع الحدث وتقويم القوى الفاعلة</li>
+                <li>الكشف عن البعد النفسي والاجتماعي والبنية</li>
+                <li>تعرف الأسلوب والتقنيات السردية</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">🎯 ستة مسارات تدريسية في اللص والكلاب</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>المسار</th><th>ما يُدرس</th></tr></thead>
+            <tbody>
+              <tr><td>تتبع الحدث</td><td>بنية الأحداث وتسلسلها — الخطاطة السردية للرواية كاملة</td></tr>
+              <tr><td>تقويم القوى الفاعلة</td><td>النموذج العاملي — وظائف الشخصيات ومحاورها</td></tr>
+              <tr><td>الكشف عن البعد النفسي</td><td>المونولوج الداخلي — تيار الوعي — الصراع الداخلي لسعيد</td></tr>
+              <tr><td>تحليل البعد الاجتماعي</td><td>الصراع الطبقي — الخيانة — الظلم الاجتماعي</td></tr>
+              <tr><td>استخراج البنية</td><td>البنية الزمنية والمكانية — تقنيات السرد</td></tr>
+              <tr><td>تعرف الأسلوب</td><td>المعجم، الصور الأسلوبية، التناص، الرمز</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- IBN AL-ROUMI MASRAHIYA -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="ibn-roumi">
+      <div class="section-title">
+        <div class="section-icon icon-red">🎭</div>
+        <h2>مسرحية "ابن الرومي في مدن الصفيح" — عبد الكريم برشيد</h2>
+        <span class="pts-badge">مؤلَّف — 6 نقط</span>
+      </div>
+
+      <div class="highlight-box hb-gold">
+        <div class="hb-title">🔑 التعريف السريع</div>
+        مسرحية احتفالية في <strong>17 لوحة</strong>، كتبها عبد الكريم برشيد عام 1975، نُشرت 1978، فازت بجائزة أحسن نص مسرحي بمهرجان مراكش 1979. تجمع بين ما هو تراثي أدبي (ابن الرومي العباسي) وما هو اجتماعي معاصر (أحياء الصفيح).
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-red">👤 التعريف بالكاتب</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>الاسم:</strong> عبد الكريم برشيد — وُلد ببركان 1943</li>
+              <li><strong>التكوين:</strong> إجازة في الأدب العربي — دكتوراه في المسرح من جامعة المولى إسماعيل 2003</li>
+              <li><strong>المسار:</strong> أسس فرقة مسرحية بالخميسات 1971 — دبلوم إخراج مسرحي من فرنسا</li>
+              <li><strong>مؤلفاته:</strong> امرؤ القيس في باريس، عطيل والخيل والبارود، المسرح الاحتفالي...</li>
+              <li><strong>إسهامه النظري:</strong> صاحب نظرية <em>المسرح الاحتفالي</em></li>
+            </ul>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-red">📖 عتبات النص</div>
+          <div class="card-body">
+            <div class="sub-title">العنوان ومفارقته</div>
+            <p><strong>ابن الرومي:</strong> شاعر عباسي (836-896م) مشهور بتشاؤمه وتطيّره. <strong>مدن الصفيح:</strong> الأحياء القصديرية المعاصرة. المفارقة: استدعاء شخصية تاريخية قديمة لتعيش في واقع معاصر مأزوم.</p>
+            <div class="sub-title" style="margin-top:10px">دواعي التأليف</div>
+            <ul class="styled">
+              <li><strong>اجتماعية وسياسية:</strong> إثارة قضية الفقراء والمهمشين في المدن العربية</li>
+              <li><strong>إبداعية وفنية:</strong> تجديد المسرح العربي وإضفاء الطابع العربي عليه</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-dark">🎪 المسرح الاحتفالي — المفهوم والمبادئ</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">تعريف الاحتفالية</div>
+              <p>تيار مسرحي ظهر في المغرب أوائل السبعينات، صدر بيانه الأول عن مجموعة الاحتفالية بمراكش 1979. تقوم على <strong>اللقاء الحي المباشر</strong> بين الممثلين والجمهور بتدمير الحدود التقليدية بين الخشبة والصالة.</div>
+              <div class="sub-title" style="margin-top:10px">المبادئ الأساسية</div>
+              <ul class="styled">
+                <li>أسبقية الحياة على الفكر (الاحتفال فعل حيوي)</li>
+                <li>معاداة السكون والثبات — الإبداع والاختلاف</li>
+                <li>الالتزام بالحرية والعدالة وكرامة الإنسان</li>
+                <li>قبول التجريب ومحاورة الذات والثقافات</li>
+                <li>إلغاء الحدود بين الجمهور والمنصة</li>
+                <li>استلهام التراث الشعبي والأسطوري والتاريخي</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">خصائص الاحتفالية</div>
+              <ul class="styled">
+                <li><strong>الإدهاش:</strong> ابتكار مواقف مدهشة تُعلي الوعي</li>
+                <li><strong>عفوية اللقاء:</strong> حوار ومبادرات آنية</li>
+                <li><strong>إبراز التناقضات الاجتماعية</strong> وتجاوزها</li>
+                <li><strong>المسرح داخل المسرح (التمسرح):</strong> تحويل المسرح لمحاسبة التجربة المسرحية ذاتها</li>
+                <li><strong>تجديد العرض</strong> بخلق وعي الوعي</li>
+              </ul>
+              <div class="warning-box">التمييز عن المسرح التأصيلي القومي (يوسف إدريس، توفيق الحكيم): الاحتفالية ترفض تقديس التراث وتؤكد الذات الإنسانية الكونية</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-red">📜 المتن الحكائي — ملخص المسرحية</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">الخط الأول: عالم خيال الظل</div>
+              <p><strong>ابن دنيال</strong> مخايل خيال الظل العجوز، يدخل مع ابنته <strong>دنيازاد</strong> بعربة فنية من التراث المنسي. يقدمان فرجتهما للجمهور كراويين ويحكيان قصة ابن الرومي في بغداد كقناع للواقع المعاصر.</p>
+              <div class="sub-title" style="margin-top:10px">الخط الثاني: واقع الحي القصديري</div>
+              <p>سكان الحي: <strong>حمدان وسعدان ورضوان</strong> — الطبقة الفقيرة المقهورة. يواجهون قرار إخلاء الحي لبناء فنادق سياحية. يرفضون القرار المفروض من فوق.</p>
+            </div>
+            <div>
+              <div class="sub-title">مراحل ابن الرومي في المسرحية</div>
+              <ul class="styled">
+                <li>🔒 <strong>الشاعر المتشائم المنكمش:</strong> منغلق خائف على نفسه، يكره جيرانه</li>
+                <li>❤️ <strong>الشاعر العاشق:</strong> يعشق عريب الجارية الجميلة</li>
+                <li>💰 <strong>الشاعر المتكسب المستلب:</strong> يكتب قصيدة لصالح رئيس المجلس البلدي</li>
+                <li>✊ <strong>الشاعر الثائر المتحرر:</strong> يتصالح مع جيرانه ويقاوم الاستغلال</li>
+              </ul>
+              <p style="margin-top:8px">النهاية: عريب تدفعه للبحث عن خلخالها في السوق = فتح الباب على العالم الخارجي</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">👥 الشخصيات الدرامية وأبعادها</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>الشخصية</th><th>الوظيفة الاجتماعية</th><th>السمات</th><th>دلالة الاسم</th></tr></thead>
+            <tbody>
+              <tr><td>ابن الرومي</td><td>شاعر فقير في كوخ صفيحي</td><td>متشائم — منكمش — عاشق — ثائر في النهاية</td><td>الاغتراب</td></tr>
+              <tr><td>عريب</td><td>جارية شاعرة مغنية راقصة</td><td>واقعية — اجتماعية — تحررية</td><td>العروبة</td></tr>
+              <tr><td>حمدان</td><td>شاعر الحي القصديري</td><td>واقعي — زعيم</td><td>الحمد (مفارقة)</td></tr>
+              <tr><td>سعدان</td><td>كاتب عمومي</td><td>حكيم الحي — واقعي</td><td>السعادة (مفارقة)</td></tr>
+              <tr><td>رضوان</td><td>عامل</td><td>ساعد الحي</td><td>الرضى (مفارقة)</td></tr>
+              <tr><td>ابن دنيال</td><td>صاحب خيال الظل والراوي</td><td>عجوز مثالي — من الماضي</td><td>ألف ليلة وليلة (تراثي)</td></tr>
+              <tr><td>دنيازاد</td><td>مساعدة الراوي</td><td>شابة — ثورية — واقعية</td><td>ألف ليلة وليلة</td></tr>
+              <tr><td>المقدم</td><td>رسول السلطة</td><td>متسلط — خبيث — ساخر</td><td>الأولوية في الإشراف</td></tr>
+              <tr><td>رئيس المجلس</td><td>سلطة الاستغلال</td><td>مستغِل — ماكر</td><td>السلطة الفاسدة</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-blue">⚙️ البنية العاملية (غريماس)</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>العامل</th><th>المحتوى</th></tr></thead>
+            <tbody>
+              <tr><td>المُرسِل</td><td>نزوع التحرر</td></tr>
+              <tr><td>الموضوع</td><td>التحرر من الظلم والعبودية والاستغلال</td></tr>
+              <tr><td>الذات (القائم بالفعل)</td><td>ابن الرومي — سكان مدن الصفيح — عريب والجواري</td></tr>
+              <tr><td>المُرسَل إليه</td><td>المجتمع</td></tr>
+              <tr><td>المساعد</td><td>الوعي بواقع الخيال — التضامن — أشعب المغفل — عاشور الأبله</td></tr>
+              <tr><td>المعيق</td><td>رئيس المجلس البلدي — الخادم — المقدم</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">🎨 الخصائص الفنية والأسلوبية</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">تقنية المسرح داخل المسرح</div>
+              <p>ابن دنيال وابنته يفتحان العرض ثم يحركان لوحات مسرحية بعربة خيال الظل. يتواريان ويظهران عند بداية كل لوحة ونهايتها. تشبه وظيفتهما تقنية <strong>التغريب عند بريخت</strong>.</p>
+              <div class="sub-title" style="margin-top:10px">دمج الأزمنة والطابع الرمزي</div>
+              <p>الأحداث تجري في الماضي والحاضر معًا. الزمن = كل الزمن العربي. المكان = كل المكان العربي. ابن الرومي وعصره مجرد خلفية تاريخية لتعرية الواقع الحالي.</p>
+            </div>
+            <div>
+              <div class="sub-title">الأساليب الفنية المعتمدة</div>
+              <ul class="styled">
+                <li><strong>السخرية:</strong> إبراز مفارقات المقدم وتناقض أقواله وأفعاله</li>
+                <li><strong>الإضحاك:</strong> عفوية ومرح الشخصيات الشعبية</li>
+                <li><strong>الشعر والإنشاد:</strong> ابن الرومي يتحدث بشعر حر — الغناء الجماعي</li>
+                <li><strong>توظيف الأدب الشعبي:</strong> خيال الظل — حكايات ألف ليلة — أبو زيد الهلالي</li>
+                <li><strong>السرد الخطابي:</strong> يستلهم خطاب الحلقة الشعبية</li>
+                <li><strong>الفضاء:</strong> ساحة الحي القصديري كمركز الفرجة الاحتفالية</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-blue">🌍 الأبعاد الدلالية</div>
+          <div class="card-body">
+            <div class="sub-title">البعد الاجتماعي</div>
+            <ul class="styled">
+              <li><strong>الاستغلال الاجتماعي:</strong> هدم أكواخ الفقراء لبناء فنادق سياحية</li>
+              <li><strong>استغلال المرأة:</strong> نظام الرق — عريب تتحرر من صكّ الشراء</li>
+              <li><strong>قضية الحرية:</strong> شرط الوجود الإنساني</li>
+            </ul>
+            <div class="sub-title" style="margin-top:8px">البعد النفسي</div>
+            <p>تشاؤم ابن الرومي وتطيّره ووساوسه — التحول من الانغلاق إلى الانفتاح بفضل عريب وإدراك الواقع.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-red">📌 ما يتكرر في الامتحان</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li>مفهوم المسرح الاحتفالي ومبادئه</li>
+              <li>دور ابن دنيال ودنيازاد كراويين</li>
+              <li>مراحل تطور ابن الرومي في المسرحية</li>
+              <li>مفارقة العنوان (التراثي والمعاصر)</li>
+              <li>البنية العاملية وعواملها الستة</li>
+              <li>تقنية المسرح داخل المسرح</li>
+              <li>دلالة الأسماء وطابع السخرية</li>
+              <li>قضية الاستغلال الاجتماعي والمرأة</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box hb-red">
+        <div class="hb-title">⚠️ أخطاء شائعة في مسرحية ابن الرومي</div>
+        الخلط بين الاحتفالية والمسرح التقليدي — إغفال دور الراوي ابن دنيال — تفسير دلالة الأسماء بوجهها الحرفي لا المفارقاتي — إهمال البعد الرمزي (ابن الرومي = المثقف العربي المتأرجح) — الخلط بين ابن الرومي التاريخي والشخصية الدرامية المصنوعة.
+      </div>
+
+      <div class="tip-box">
+        <strong>خلاصة الحفظ السريع:</strong> المسرحية = <strong>احتفالية + اجتماعية + واقعية جدلية</strong> تستحضر التراث لتشريح الحاضر. محوران: واقع الحي القصديري + خيال الظل. ابن الرومي يموت ثم ينبعث (كالعنقاء) من الانغلاق إلى الثورة بفضل عريب والوعي.
+      </div>
+    </section>
+
+    <div class="ornament-divider">❧ ✦ ❧</div>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- الأفعال الكلامية -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="af3al-kalamiya">
+      <div class="section-title">
+        <div class="section-icon icon-blue">💬</div>
+        <h2>الأفعال الكلامية — الدورة الثانية</h2>
+      </div>
+
+      <div class="highlight-box hb-blue">
+        <div class="hb-title">مدخل</div>
+        نظرية الأفعال الكلامية تدرس كيف تُنجز اللغة أفعالًا، فكل قول (خبري أو إنشائي) يتضمن فعلًا كلاميًا يريد المتكلم تحقيق غرض منه في المخاطب.
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-blue">📖 التعريف والمستويات الثلاثة</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>الفعل</th><th>التعريف</th><th>مثال</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>الفعل الكلامي</strong><br><em>(Acte locutoire)</em></td>
+                <td>فعل القول المتلفَّظ به في سياق لغوي تواصلي متعارف عليه (الألفاظ ذاتها)</td>
+                <td>"دمروا مكاتبهم"</td>
+              </tr>
+              <tr>
+                <td><strong>الفعل التكلمي</strong><br><em>(Acte illocutoire)</em></td>
+                <td>الفعل الإنجازي الذي يقوم به المتكلم أثناء تلفظه = الغرض من التلفظ (أمر، نهي، إخبار، وعد، تحذير...)</td>
+                <td>الأمر بالتدمير = قوة إنجازية</td>
+              </tr>
+              <tr>
+                <td><strong>الفعل التكليمي</strong><br><em>(Acte perlocutoire)</em></td>
+                <td>الأثر الذي يحدثه التكلم في المخاطب (يصدق، يكذب، يستجيب، يرفض، يتأثر...)</td>
+                <td>الجند يُنفّذون الأمر</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-blue">✅ الفعل الكلامي المباشر</div>
+          <div class="card-body">
+            <p>كل فعل كلامي <strong>صريح في الدلالة</strong> على الغرض من الكلام إخبارًا أو طلبًا، تدل عليه صيغ الجمل الظاهرة.</p>
+            <p>يُنجز بـ <strong>قوة إنجازية حرفية</strong> متضمنة في صيغة الجملة.</p>
+            <div class="highlight-box hb-blue" style="margin-top:8px">
+              مثال: "دمروا مكاتبهم" = أمر مباشر بقوة إنجازية حرفية للأمر
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header card-header-gold">↪️ الفعل الكلامي غير المباشر</div>
+          <div class="card-body">
+            <p>كل فعل كلامي <strong>مشتق من المباشر</strong>، يستعمل أساليب وعبارات للدلالة على غيرها.</p>
+            <p>يتحقق بـ <strong>قوة إنجازية مستلزمة</strong> تُفهم من سياق الكلام لا من صيغته الحرفية.</p>
+            <div class="highlight-box hb-gold" style="margin-top:8px">
+              مثال: "ربنا لا تزغ قلوبنا" = نهي في الصيغة لكنه دعاء والتماس في المعنى المستلزم
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">📌 أمثلة التحويل من المباشر إلى غير المباشر</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>الصيغة الحرفية (المباشرة)</th><th>المعنى المستلزم (غير المباشر)</th><th>السياق</th></tr></thead>
+            <tbody>
+              <tr><td>الاستفهام: "أليس لي حق القبول أو الرفض؟"</td><td>استنكار واحتجاج على الحرمان</td><td>دنيازاد ترفض القرار المفروض</td></tr>
+              <tr><td>الإخبار: "إنها رغبة السلطان"</td><td>قطع أمل الفتاة في الرفض</td><td>الأم تُسكت ابنتها</td></tr>
+              <tr><td>النهي: "لا تزغ قلوبنا"</td><td>الدعاء والالتماس</td><td>آية كريمة — غياب شرط الاستعلاء</td></tr>
+              <tr><td>الأمر: "هب لنا من لدنك رحمة"</td><td>الطلب والالتماس لا الإلزام</td><td>السياق الديني يُحوّل الأمر</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="highlight-box hb-red">
+        <div class="hb-title">⚠️ أخطاء شائعة</div>
+        الخلط بين الفعل التكلمي والتكليمي — إهمال السياق عند تحديد القوة الإنجازية — الاعتقاد أن الجمل الخبرية دائمًا مباشرة (هي قد تكون غير مباشرة حسب السياق).
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- الاتساق التفصيلي -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="ittisaq-detail">
+      <div class="section-title">
+        <div class="section-icon icon-blue">🔗</div>
+        <h2>الاتساق — تفصيل معمّق (الدورة الثانية)</h2>
+      </div>
+
+      <div class="highlight-box hb-blue">
+        <div class="hb-title">التعريف</div>
+        <strong>الاتساق</strong> هو التماسك الحاصل بين المفردات والجمل المشكِّلة للنص، عبر وسائل لغوية تصل بين عناصره، وتضمن تمييزه عن اللانص. يكون <strong>تركيبيًا</strong> و<strong>دلاليًا</strong> و<strong>معجميًا</strong>.
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-blue">🏗️ الاتساق التركيبي — الوصل</div>
+        <div class="card-body">
+          <p>يتحقق عبر <strong>أدوات الوصل</strong> بين جمل النص:</p>
+          <div class="grid-3">
+            <div class="mini-card">
+              <h4>العطف</h4>
+              <p>و، أو، ف، ثم، لكن، بل...</p>
+            </div>
+            <div class="mini-card">
+              <h4>الموصولية</h4>
+              <p>الذي، التي، الذين، ما...</p>
+            </div>
+            <div class="mini-card">
+              <h4>التعليل والاستدراك</h4>
+              <p>لأنه، لذا، بل، إذن...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-blue">🔍 الاتساق الدلالي — الإحالة</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>نوع الإحالة</th><th>التعريف</th><th>الأداة</th><th>مثال</th></tr></thead>
+            <tbody>
+              <tr><td><strong>الإحالة القبلية</strong></td><td>تحيل إلى عنصر سابق في النص</td><td>ضمائر — أسماء إشارة</td><td>"الاتجاه... وأنصار هذا الاتجاه"</td></tr>
+              <tr><td><strong>الإحالة البعدية</strong></td><td>تحيل إلى عنصر لاحق في النص</td><td>أسماء إشارة</td><td>"هذا الاتجاه..." قبل ذكره</td></tr>
+              <tr><td><strong>الإحالة المقالية (النصية)</strong></td><td>تحيل إلى عنصر داخل النص</td><td>الضمائر والإشارة</td><td>"عملية التفسير هذه"</td></tr>
+              <tr><td><strong>الإحالة المقامية</strong></td><td>تحيل إلى عنصر خارج النص</td><td>الضمائر والإشارة</td><td>"أنصار هذا الاتجاه" = النقاد الاجتماعيون</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">📚 الاتساق المعجمي — التكرار والتضام</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">التكرار (Répétition)</div>
+              <p>إعادة عنصر معجمي بعينه، أو بمرادفه، أو بعنصر عام شامل له. يربط جمل النص دون وصل أو إحالة.</p>
+              <table class="exam-table" style="margin-top:8px">
+                <thead><tr><th>النوع</th><th>المثال</th></tr></thead>
+                <tbody>
+                  <tr><td>تكرار لفظي</td><td>"الصعود... الصعود سهل"</td></tr>
+                  <tr><td>ترادف</td><td>"الصعود... التسلق سهل"</td></tr>
+                  <tr><td>عنصر عام</td><td>"الصعود... العمل سهل"</td></tr>
+                  <tr><td>شمول</td><td>"الصعود... الشيء سهل"</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div>
+              <div class="sub-title">التضام (Collocation)</div>
+              <p>توارد كلمتين ترتبطان بعلاقة معجمية غير التكرار. يُحقق الاتساق عبر:</p>
+              <ul class="styled">
+                <li><strong>الطباق / التعارض:</strong> الولد ≠ البنات</li>
+                <li><strong>الجزئية:</strong> إصبع — يد</li>
+                <li><strong>الكلية:</strong> بستان — زهرة</li>
+                <li><strong>الترتيب العددي:</strong> واحد — اثنان</li>
+                <li><strong>الترتيب الإداري:</strong> الناظر — المدير</li>
+                <li><strong>المجاورة:</strong> البحر — الشاطئ</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-box">
+        <strong>للحفظ السريع:</strong> الاتساق = شكلي (تركيبي بالوصل + دلالي بالإحالة + معجمي بالتكرار والتضام). هو الظاهرة اللغوية التي تجعل النص متماسكًا لا مفككًا.
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- الانسجام التفصيلي -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="insijam-detail">
+      <div class="section-title">
+        <div class="section-icon icon-green">🧩</div>
+        <h2>الانسجام — تفصيل معمّق (الدورة الثانية)</h2>
+      </div>
+
+      <div class="highlight-box hb-green">
+        <div class="hb-title">التعريف الاصطلاحي</div>
+        <strong>الانسجام</strong> لغةً: ضم الشيء إلى الشيء. اصطلاحًا: مجموع الآليات الظاهرة والخفية التي تجعل من خطاب ما مفهومًا وقابلًا للتأويل. وهو <em>من صنع القارئ</em> لا النص ذاته، إذ يحكم القارئ بوجوده عبر مبادئ وعمليات.
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">📋 المبادئ الأربعة للانسجام</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>المبدأ</th><th>التعريف</th><th>كيف يتحقق</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>مبدأ السياق</strong></td>
+                <td>علاقة النص بالقارئ تُمكّنه من تحديد ظروف القضية وزمانها ومكانها</td>
+                <td>تحديد نوع النص وموضوعه وجنسه من القراءة الأولى</td>
+              </tr>
+              <tr>
+                <td><strong>التأويل المحلي</strong></td>
+                <td>قدرة القارئ على تأويل مفردات النص ومعرفة علاقاتها ببعضها</td>
+                <td>تفكيك دلالات العناصر اعتمادًا على قرائن النص نفسه</td>
+              </tr>
+              <tr>
+                <td><strong>مبدأ التشابه</strong></td>
+                <td>تشابه النص مع نصوص أخرى في القضية التي يقاربها</td>
+                <td>ربط النص بجنسه أو توجهه النقدي أو الاجتماعي المعروف</td>
+              </tr>
+              <tr>
+                <td><strong>مبدأ التغريض</strong></td>
+                <td>الموضوع الرئيسي / النواة الرئيسية المحورية التي يتمحور حولها الخطاب</td>
+                <td>الكلمة المحور التي تتكرر وتصبّ فيها كل المحاور الجزئية</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-green">⚙️ العمليات المحققة للانسجام</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div class="mini-card">
+              <h4>الخلفية المعرفية</h4>
+              <p>المخزون الفكري والثقافي للقارئ الذي يُمكّنه من تفكيك مفردات النص وتأويل دلالاتها وأبعادها (معرفة الأشخاص والمصطلحات والمفاهيم).</p>
+            </div>
+            <div class="mini-card">
+              <h4>الخلفية التنظيمية</h4>
+              <p>ما يستحضره القارئ من تمثلات حول النص بانتظام: تحديد مجال النص وجنسه ونمطه وخلفيته النظرية، مما يساعد على فهمه والانسجام مع معطياته.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box hb-red">
+        <div class="hb-title">⚠️ الفرق الجوهري بين الاتساق والانسجام</div>
+        <strong>الاتساق</strong> = آليات <em>لغوية ظاهرة</em> تربط جمل النص شكليًا (أدوات الربط، الضمائر، الإحالة...). <strong>الانسجام</strong> = آليات <em>دلالية خفية</em> مبنية في ذهن القارئ (السياق، التأويل، التشابه، التغريض). الاتساق من النص — الانسجام من القارئ.
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- الخطاطة السردية التفصيلية -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="khutata-sardiya">
+      <div class="section-title">
+        <div class="section-icon icon-gold">📖</div>
+        <h2>الخطاطة السردية — تفصيل معمّق (الدورة الثانية)</h2>
+      </div>
+
+      <div class="highlight-box hb-gold">
+        <div class="hb-title">التعريف الدقيق</div>
+        الخطاطة السردية: تمثيل مبسط ومختصر لمختلف العمليات التحويلية الكبرى في مجرى السرد، تنتظم وفق بنية ثلاثية: <strong>البداية + الوسط + النهاية</strong>. طول النص أو قصره لا يُغير من بنيتها.
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">🗺️ البنية الثلاثية للخطاطة</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>المرحلة</th><th>الاسم التقني</th><th>الوصف</th><th>السمات</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>البداية</strong></td>
+                <td>الوضعية الأولية / وضعية الانطلاق</td>
+                <td>تقديم الفرش العام للحكاية: الزمن والشخصيات والحيز</td>
+                <td>السكون والهدوء — الاستقرار</td>
+              </tr>
+              <tr>
+                <td><strong>الوسط</strong></td>
+                <td>وضعية السيرورة والتحول</td>
+                <td>الحدث المحرك + تطور الحدث + التأزم + النتيجة</td>
+                <td>التحول التصاعدي — الصراع — اختلال التوازن</td>
+              </tr>
+              <tr>
+                <td><strong>النهاية</strong></td>
+                <td>الوضعية النهائية</td>
+                <td>حسم الحدث وإعادة التوازن أو تثبيت الوضع الجديد</td>
+                <td>السكون والهدوء — نهاية سعيدة أو مأسوية أو مفتوحة</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="highlight-box hb-red">
+        <div class="hb-title">⚠️ تنبيه: الخطاطة السردية ≠ النموذج العاملي</div>
+        <strong>الخطاطة السردية</strong>: تحليل تسلسل الأحداث عبر الزمن (بداية/وسط/نهاية). <strong>النموذج العاملي</strong>: تحليل القوى الفاعلة والعلاقات بين الشخصيات (الذات/الموضوع/المرسل/المرسل إليه/المساعد/المعيق).
+      </div>
+
+      <div class="tip-box">
+        <strong>نصيحة الامتحان:</strong> عند تطبيق الخطاطة السردية، حدد بدقة <em>الحدث المحرك</em> الذي يُحدث الاختلال ويُنقل الحكاية من البداية إلى الوسط — هذا هو العنصر الأكثر تقييمًا في التصحيح.
+      </div>
+    </section>
+
+    <div class="ornament-divider">❧ ✦ ❧</div>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 15. MANHAJIYA NOSSOS -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="manhajiya-nossos">
+      <div class="section-title">
+        <div class="section-icon icon-gold">🗝️</div>
+        <h2>منهجية الإجابة: درس النصوص</h2>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-dark">📋 الخطوات المنهجية التفصيلية (14 نقطة)</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">1. التأطير والملاحظة (2 نقطة)</div>
+              <ul class="steps">
+                <li>تحديد جنس النص (شعر / قصة / مسرحية / نص نقدي)</li>
+                <li>تحديد الاتجاه الأدبي أو المدرسة الشعرية</li>
+                <li>تأطير النص تاريخيًّا واجتماعيًّا</li>
+                <li>تحديد موضوع النص الإجمالي في جملة</li>
+              </ul>
+
+              <div class="sub-title">2. الفهم (2 نقطة)</div>
+              <ul class="steps">
+                <li>تحديد المضامين والأفكار الواردة في النص</li>
+                <li>تلخيصها بأسلوب شخصي</li>
+                <li>أو جرد القضايا الأساسية وتصنيفها</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">3. التحليل (6 نقط) — أهم مرحلة</div>
+              <ul class="steps">
+                <li>تحديد الحقول المعجمية والدلالية ووظائفها</li>
+                <li>تفكيك النص إلى عناصره وإبراز العلاقات بينها</li>
+                <li>حصر العناصر الإشكالية التي يطرحها النص</li>
+                <li>رصد الخصائص الفنية (الإيقاع، الصورة، الأسلوب)</li>
+                <li>بيان الطريقة المعتمدة في عرض القضايا</li>
+                <li>تحديد الظاهرة اللغوية وتوظيفها</li>
+              </ul>
+
+              <div class="sub-title">4. التركيب والتقويم (4 نقط)</div>
+              <ul class="steps">
+                <li>تركيب نتائج التحليل في فقرة متماسكة</li>
+                <li>الكشف عن موقف الكاتب ومقصديته</li>
+                <li>مناقشة المواقف وإبداء الرأي الشخصي المعلَّل</li>
+                <li>إبراز انتماء النص للاتجاه أو التيار</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">✍️ نموذج هيكل الإجابة</div>
+        <div class="card-body">
+          <div class="highlight-box hb-gold">
+            <div class="hb-title">هيكلة الموضوع الإنشائي</div>
+            <ol class="styled">
+              <li><strong>المقدمة / التأطير:</strong> فقرة تُعرّف النص وتضعه في سياقه وتُعلن الإشكالية</li>
+              <li><strong>صلب الموضوع / التحليل:</strong> المضامين، ثم الخصائص الفنية، ثم الظاهرة اللغوية — في منطق متسلسل</li>
+              <li><strong>الخاتمة / التركيب والتقويم:</strong> استخلاص مقصدية الكاتب + الرأي الشخصي + إبراز الانتماء الأدبي</li>
+            </ol>
+          </div>
+          <div class="tip-box">الإجابة يجب أن تكون على شكل موضوع إنشائي متكامل بمقدمة وصلب وخاتمة — لا قائمة من النقاط المبعثرة</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 16. MANHAJIYA MOALAFAT -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="manhajiya-moalafat">
+      <div class="section-title">
+        <div class="section-icon icon-green">📗</div>
+        <h2>منهجية الإجابة: درس المؤلفات</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-green">📝 المجاطي — ظاهرة الشعر الحديث</div>
+          <div class="card-body">
+            <ul class="steps">
+              <li><strong>التأطير (1ن):</strong> تعريف بالمؤلف (نبذة موجزة عن المجاطي) + وضع المقطع في موضوع الامتحان ومحاور الكتاب</li>
+              <li><strong>التحليل (4ن):</strong>
+                <ul class="styled" style="margin-top:6px">
+                  <li>تحديد الإشكالية المحورية للمقطع</li>
+                  <li>إبراز علاقتها بباقي قضايا الكتاب</li>
+                  <li>بيان المنهج الذي اعتمده المجاطي</li>
+                  <li>تحليل الحجج والشواهد المعتمدة</li>
+                </ul>
+              </li>
+              <li><strong>التركيب والتقويم (1ن):</strong> إبراز قيمة المؤلف + إبداء الرأي الشخصي المعلَّل + الخلاصة الجامعة</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header card-header-green">📝 محفوظ — اللص والكلاب</div>
+          <div class="card-body">
+            <ul class="steps">
+              <li><strong>التأطير (1ن):</strong> نبذة عن نجيب محفوظ + تحديد موقع المقطع في المسار العام لأحداث الرواية</li>
+              <li><strong>التحليل (4ن):</strong> تحليل المقطع باعتماد واحد أو أكثر من المسارات الستة:
+                <ul class="styled" style="margin-top:6px">
+                  <li>تتبع الحدث: ما الذي وقع؟ كيف؟ ولماذا؟</li>
+                  <li>تقويم القوى الفاعلة (النموذج العاملي)</li>
+                  <li>الكشف عن البعد النفسي (المونولوج الداخلي)</li>
+                  <li>البعد الاجتماعي (الصراعات والمواقف)</li>
+                  <li>البنية السردية (الزمن، المكان، الراوي)</li>
+                  <li>الأسلوب (اللغة، الصور، الرمز)</li>
+                </ul>
+              </li>
+              <li><strong>التركيب والتقويم (1ن):</strong> خلاصة تحليلية + إبداء الرأي الشخصي</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 17. TABIR -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="tabir">
+      <div class="section-title">
+        <div class="section-icon icon-purple">✍️</div>
+        <h2>مهارات التعبير والإنشاء</h2>
+      </div>
+
+      <div class="highlight-box hb-gold">
+        <div class="hb-title">ملاحظة أساسية</div>
+        التعبير والإنشاء لا يُسأل عنه مستقلًّا في الامتحان الوطني، بل يُدمج في الموضوع الإنشائي لدرس النصوص ودرس المؤلفات — المترشح يُعبّر كتابةً عن تحليله بلغة سليمة.
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header card-header-purple">📝 أنواع التعبير الكتابي المطلوبة</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li><strong>التعبير المنهجي حول نص شعري:</strong> كتابة مقال تحليلي منهجي</li>
+              <li><strong>التعبير حول نص نثري إبداعي:</strong> التحليل السردي والمسرحي</li>
+              <li><strong>الإنشاء حول قضية أدبية:</strong> مناقشة إشكالية من منظور نقدي</li>
+              <li><strong>الإنشاء حول قولة نقدية:</strong> فهم القولة ومناقشتها وتدعيمها أو تفنيدها</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header card-header-purple">🏗️ مواصفات الكتابة الجيدة</div>
+          <div class="card-body">
+            <ul class="styled">
+              <li>التماسك والانسجام بين الفقرات</li>
+              <li>حسن الانتقال بين المراحل (روابط ناجعة)</li>
+              <li>سلامة اللغة والإعراب والنحو</li>
+              <li>توظيف المصطلح الأدبي بدقة</li>
+              <li>الاستشهاد المناسب من النص</li>
+              <li>إبداء رأي شخصي مُعلَّل ومستند</li>
+              <li>حسن الخط والترتيب</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 18. AKHTA' + TIPS -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="section-block" id="akhta">
+      <div class="section-title">
+        <div class="section-icon icon-red">⚠️</div>
+        <h2>الأخطاء الشائعة وكيفية تفاديها</h2>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="error-box">الخلط بين التيارات الأدبية (الإحياء والرومانسية وتكسير البنية)</div>
+          <div class="error-box">الاكتفاء بسرد المعلومات دون ربطها بالنص المطروح</div>
+          <div class="error-box">إهمال الظاهرة اللغوية وعدم توظيفها في التحليل</div>
+          <div class="error-box">الخلط بين التكرار والتوازي في التحليل الشعري</div>
+          <div class="error-box">الكتابة في شكل نقاط مبعثرة بدلًا من الموضوع الإنشائي المتماسك</div>
+          <div class="error-box">إهمال التأطير والوقوع مباشرةً في التحليل دون تقديم</div>
+        </div>
+        <div>
+          <div class="error-box">إهمال الخاتمة (التركيب والتقويم) التي تُمثل 4 نقط من أصل 14</div>
+          <div class="error-box">تحليل نص المؤلفات دون الإشارة للسياق أو المسار الروائي</div>
+          <div class="error-box">الخلط بين الراوي والشاعر/الكاتب في النصوص الأدبية</div>
+          <div class="error-box">عدم الإجابة عن الإشكالية المطروحة في القولة وإبداء الرأي فيها</div>
+          <div class="error-box">استخدام مصطلحات غير دقيقة (الصورة البيانية بدلًا من تحديد نوعها)</div>
+          <div class="error-box">تجاوز الوقت المخصص لأحد المجالين على حساب الآخر</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="tips">
+      <div class="section-title">
+        <div class="section-icon icon-green">🌟</div>
+        <h2>مفاتيح النجاح والنصائح الذهبية</h2>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-dark">🏆 استراتيجية الامتحان الأمثل</div>
+        <div class="card-body">
+          <div class="grid-2">
+            <div>
+              <div class="sub-title">⏰ تدبير الوقت</div>
+              <ul class="styled">
+                <li>قراءة الامتحان كاملًا أولًا: 10 دقائق</li>
+                <li><strong>درس النصوص (14 ن):</strong> حوالي 100-110 دقيقة</li>
+                <li><strong>درس المؤلفات (6 ن):</strong> حوالي 45-50 دقيقة</li>
+                <li>المراجعة النهائية: 10 دقائق</li>
+              </ul>
+
+              <div class="sub-title">📖 قراءة النص</div>
+              <ul class="styled">
+                <li>قراءة النص مرتين: مرة للفهم، ومرة للتحليل</li>
+                <li>تحديد الكلمات المفتاحية بالتسطير</li>
+                <li>تحديد الجنس الأدبي والاتجاه من أول قراءة</li>
+                <li>ملاحظة الشكل قبل التعمق في المضمون</li>
+              </ul>
+            </div>
+            <div>
+              <div class="sub-title">✍️ الكتابة</div>
+              <ul class="styled">
+                <li>ابدأ بمسوّدة للفقرات الأساسية ثم حرّرها</li>
+                <li>استعمل روابط الانتقال: (وعليه، إضافةً، في المقابل، خلاصة القول...)</li>
+                <li>وظّف المصطلحات الأدبية الدقيقة في مواضعها</li>
+                <li>اقتبس من النص بين مزدوجتين مع ذكر رقم السطر</li>
+                <li>لا تنسَ الرأي الشخصي المُعلَّل في الخاتمة</li>
+              </ul>
+
+              <div class="sub-title">💎 ما يرفع النقطة</div>
+              <ul class="styled">
+                <li>دقة المصطلح الأدبي والنقدي</li>
+                <li>الشاهد المناسب من النص في موضعه</li>
+                <li>الربط بين الخصائص الفنية والدلالة</li>
+                <li>إبداء رأي شخصي ناضج ومعلَّل</li>
+                <li>جودة التعبير وسلامة اللغة</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header card-header-gold">🎯 جدول المراجعة السريعة — ما يجب حفظه</div>
+        <div class="card-body">
+          <table class="exam-table">
+            <thead><tr><th>العنصر</th><th>المحتوى الأساسي</th><th>الأولوية</th></tr></thead>
+            <tbody>
+              <tr><td>سلم التنقيط</td><td>14 ن نصوص / 6 ن مؤلفات / التوزيع المهاري</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>إحياء النموذج</td><td>البارودي، شوقي، حافظ — الخصائص الثلاث</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>سؤال الذات</td><td>جماعة الديوان وأبولو والمهجر — الذاتية</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>تكسير البنية</td><td>السياب ونازك 1947 — التفعيلة والسطر والمقطع والوقفة</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>الظواهر الشعرية</td><td>التوازي، التكرار، الرمز، الأسطورة، الصورة</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>الخطاطة السردية</td><td>الخمس مراحل + النموذج العاملي + الزمن</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>المجاطي</td><td>ظاهرة الشعر الحديث — الإشكالية + المنهج + القيمة</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>اللص والكلاب</td><td>المسارات الست + الشخصيات + المونولوج + الرمز</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>ابن الرومي في مدن الصفيح</td><td>الاحتفالية + مراحل ابن الرومي + البنية العاملية + الشخصيات</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>الأفعال الكلامية</td><td>كلامي/تكلمي/تكليمي — مباشر/غير مباشر — القوة الإنجازية</td><td class="pts-cell">⭐⭐⭐</td></tr>
+              <tr><td>الاتساق المعجمي</td><td>التكرار (لفظي، ترادف، شمول) + التضام (طباق، جزئية، كلية...)</td><td class="pts-cell">⭐⭐</td></tr>
+              <tr><td>الانسجام</td><td>السياق + التأويل + التشابه + التغريض + الخلفية المعرفية</td><td class="pts-cell">⭐⭐</td></tr>
+              <tr><td>المنهجية</td><td>التأطير / الفهم / التحليل / التركيب والتقويم</td><td class="pts-cell">⭐⭐⭐</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- FINAL SUMMARY BOX -->
+      <div class="score-summary-box" style="margin-top:30px">
+        <h3>🎓 ملخص ما تحتاجه لتتجاوز 16/20</h3>
+        <div class="big-score">
+          <div class="big-score-item"><span class="n">📜</span><span class="l">فهم النص + التأطير الصحيح</span></div>
+          <div class="big-score-item"><span class="n">🔬</span><span class="l">تحليل دقيق + مصطلح أدبي</span></div>
+          <div class="big-score-item"><span class="n">💡</span><span class="l">رأي شخصي معلّل ناضج</span></div>
+          <div class="big-score-item"><span class="n">✍️</span><span class="l">لغة سليمة + انسجام</span></div>
+        </div>
+        <p style="color:#c8b89a;font-size:0.85rem;text-align:center;margin-top:8px">
+          ركّز على التحليل (43% من النقط في درس النصوص) — والتركيب والتقويم (29%) — ولا تُهمل التأطير والفهم (28% مجتمعَين).
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div style="text-align:center;padding:30px 0;color:var(--text-light);font-size:0.78rem;border-top:1px solid var(--border);margin-top:20px">
+      <p>المركز الوطني للامتحانات وتقييم التعلمات | الإطار المرجعي للباكالوريا 2025</p>
+      <p style="margin-top:4px">شعبة الآداب والعلوم الإنسانية — مادة اللغة العربية وآدابها</p>
+      <div style="margin-top:16px;display:inline-block;background:var(--ink);border:1px solid var(--gold);border-radius:8px;padding:8px 24px;">
+        <span style="color:var(--gold);font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;">Created by</span>
+        <span style="display:block;color:var(--gold-light);font-family:'Amiri',serif;font-size:1.1rem;font-weight:700;margin-top:2px;">Abdelhamid Haji</span>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script>
+// Highlight active nav link on scroll
+const sections = document.querySelectorAll('section[id], div[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => {
+        link.style.color = '';
+        link.style.borderRightColor = '';
+      });
+      const active = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+      if (active) {
+        active.style.color = 'var(--gold-light)';
+        active.style.borderRightColor = 'var(--gold)';
+      }
+    }
+  });
+}, { threshold: 0.3 });
+
+sections.forEach(s => observer.observe(s));
+
+// Smooth scroll
+document.querySelectorAll('.nav-link, .toc-item a').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+</body>
+</html>
